@@ -1,6 +1,6 @@
-# BASE Inc. (BASE) — Business Architecture for Smart Enterprises — AI advisory, AI strategy consulting, AI governance advisory and organizational intelligence
+# BASE Inc. (BASE); Business Architecture for Smart Enterprises; AI advisory, AI strategy consulting, AI governance advisory and organizational intelligence
 
-> BASE Inc. is a business architecture, data engineering, and AI enablement company. Its flagship ecosystem, BASE CORE, connects fragmented organizational data into trusted, governed knowledge so people, applications, and AI can work from the same reliable foundation — with permissions enforced before retrieval and answers traceable to source records.
+> BASE Inc. is a business architecture, data engineering, and AI enablement company. Its flagship ecosystem, BASE CORE, connects fragmented organizational data into trusted, governed knowledge so people, applications, and AI can work from the same reliable foundation; with permissions enforced before retrieval and answers traceable to source records.
 
 BASE (commercial name) / BASE Inc. (company name) helps document-intensive organizations move from fragmented information to connected intelligence. It is not a chatbot vendor and does not sell AI hype: engagements start with one measurable workflow, a paid assessment, and a scoped pilot with agreed acceptance criteria.
 
@@ -14,14 +14,14 @@ Sitemap: https://baseintel.github.io/base-website/sitemap.xml
 
 BASE CORE is the integrated organizational intelligence ecosystem built and operated by BASE Inc. It is not merely a document repository, vector database, data lake, or chatbot. It connects data, knowledge, systems, and operations through eight layers:
 
-1. Source & acquisition — paper, scanners, files, email, SaaS, ERP/CRM, databases, APIs, images, audio, video, operational systems.
-2. Ingestion & processing — connectors, OCR, parsing, transcription, extraction, validation, deduplication, batch and event pipelines.
-3. Data foundation — original files, structured tables, document store, metadata catalog, master/reference data, versioning, lineage.
-4. Knowledge layer — taxonomies, ontologies, entity resolution, relationships, knowledge graphs, semantic metadata, business glossary.
-5. AI representation — embeddings and vector indexes where useful, chunking, multimodal indexes, feature preparation for specific models.
-6. Governance & security — identity, role/attribute-based access, consent, classification, encryption, retention, audit, provenance, quality controls.
-7. Services & experience — governed search, retrieval-augmented generation (RAG), copilots, APIs, dashboards, workflow automation, analytics.
-8. Operations & assurance — monitoring, evaluation, feedback, re-indexing, model/prompt evaluation, cost controls, incident response, continuous improvement.
+1. Source & acquisition; paper, scanners, files, email, SaaS, ERP/CRM, databases, APIs, images, audio, video, operational systems.
+2. Ingestion & processing; connectors, OCR, parsing, transcription, extraction, validation, deduplication, batch and event pipelines.
+3. Data foundation; original files, structured tables, document store, metadata catalog, master/reference data, versioning, lineage.
+4. Knowledge layer; taxonomies, ontologies, entity resolution, relationships, knowledge graphs, semantic metadata, business glossary.
+5. AI representation; embeddings and vector indexes where useful, chunking, multimodal indexes, feature preparation for specific models.
+6. Governance & security; identity, role/attribute-based access, consent, classification, encryption, retention, audit, provenance, quality controls.
+7. Services & experience; governed search, retrieval-augmented generation (RAG), copilots, APIs, dashboards, workflow automation, analytics.
+8. Operations & assurance; monitoring, evaluation, feedback, re-indexing, model/prompt evaluation, cost controls, incident response, continuous improvement.
 
 Key principle: not all data should be converted into embeddings. Structured records, metadata, source documents, media, and knowledge graphs remain essential. CORE preserves original sources and creates fit-for-purpose representations linked by stable identifiers, lineage, and access controls.
 
@@ -30,12 +30,12 @@ Key principle: not all data should be converted into embeddings. Structured reco
 Initial focus: organizations of roughly 10–250 people with thousands of records across multiple sources and a recurring workflow where staff search, reconcile, extract, summarize, or re-enter information. The architecture scales to larger organizations.
 
 Priority verticals:
-- Accounting & professional services — client file search, engagement knowledge, document extraction, policy retrieval.
-- Legal services — matter-file search, contract and precedent retrieval, discovery support, clause extraction, knowledge management, with privilege controls.
-- Construction & engineering — project records, drawings and specifications, RFIs, submittals, site photos, safety records, lessons learned.
-- Manufacturing & distribution — SOPs, maintenance records, quality documents, work orders, supplier and inventory data.
-- Nonprofits & education — program records, grants, policies, case documentation, research and institutional knowledge.
-- Healthcare — later-stage focus only, because sensitive data and regulation require mature controls and specialist expertise.
+- Accounting & professional services; client file search, engagement knowledge, document extraction, policy retrieval.
+- Legal services; matter-file search, contract and precedent retrieval, discovery support, clause extraction, knowledge management, with privilege controls.
+- Construction & engineering; project records, drawings and specifications, RFIs, submittals, site photos, safety records, lessons learned.
+- Manufacturing & distribution; SOPs, maintenance records, quality documents, work orders, supplier and inventory data.
+- Nonprofits & education; program records, grants, policies, case documentation, research and institutional knowledge.
+- Healthcare; later-stage focus only, because sensitive data and regulation require mature controls and specialist expertise.
 
 ## Services
 
@@ -48,23 +48,23 @@ Priority verticals:
 
 ## Packages (indicative CAD pricing, not guaranteed quotes)
 
-- BASE DISCOVER — Readiness Assessment: $750–$2,500 CAD. Assessment, source inventory, use-case shortlist, risk review, roadmap.
-- BASE FOUNDATION — Digitize & Clean: $1,500–$5,000 CAD. Small bounded digitization or data-cleaning engagement with clear acceptance criteria.
-- BASE BUSINESS — Connect & Search: $7,500–$20,000 CAD. Multi-source integration, structured repository, metadata, search, one priority workflow.
-- BASE CORE PILOT — Governed AI Pilot: $10,000–$30,000+ CAD. Scoped CORE deployment, selected connectors, governed retrieval, one measurable AI/business use case.
-- BASE MANAGED — Managed Intelligence: $500–$3,000+ CAD/month. Monitoring, refresh, support, quality reporting, maintenance, incremental improvements.
+- BASE DISCOVER; Readiness Assessment: $750–$2,500 CAD. Assessment, source inventory, use-case shortlist, risk review, roadmap.
+- BASE FOUNDATION; Digitize & Clean: $1,500–$5,000 CAD. Small bounded digitization or data-cleaning engagement with clear acceptance criteria.
+- BASE BUSINESS; Connect & Search: $7,500–$20,000 CAD. Multi-source integration, structured repository, metadata, search, one priority workflow.
+- BASE CORE PILOT; Governed AI Pilot: $10,000–$30,000+ CAD. Scoped CORE deployment, selected connectors, governed retrieval, one measurable AI/business use case.
+- BASE MANAGED; Managed Intelligence: $500–$3,000+ CAD/month. Monitoring, refresh, support, quality reporting, maintenance, incremental improvements.
 
 Actual fees depend on data volume, source complexity, quality, security requirements, integrations, service levels, and acceptance criteria. Large or regulated projects are priced after discovery. BASE does not promise perfect OCR, complete automation, or guaranteed AI accuracy; measurable thresholds and human review are agreed up front.
 
 ## Delivery method: BASE DATA 7
 
-- B — Business Data Assessment: goals, users, workflows, sources, volumes, sensitivity, constraints, baseline. Deliverable: assessment report, source inventory, prioritized use cases.
-- A — Acquisition & Digitization: connect systems, collect authorized data, scan/OCR/parse/transcribe/extract. Deliverable: controlled source archive and acquisition log.
-- S — Structuring & Standardization: clean, normalize, classify, validate, deduplicate, map entities, apply metadata. Deliverable: structured datasets, metadata, data dictionary.
-- E — Embedding & AI Preparation: fit-for-purpose indexes, chunks, embeddings, features, retrieval inputs. Deliverable: search/index assets and AI-ready data products.
-- D — Data Governance & Security: permissions, lineage, retention, encryption, audit, quality, privacy. Deliverable: governance rules, access model, control evidence.
-- A — AI Application Integration: connect approved data services to search, RAG, copilots, APIs, analytics, workflows. Deliverable: working integration and user documentation.
-- T — Testing & Continuous Optimization: quality, security, relevance, latency, cost, usability, business impact. Deliverable: acceptance report, monitoring, improvement backlog.
+- B; Business Data Assessment: goals, users, workflows, sources, volumes, sensitivity, constraints, baseline. Deliverable: assessment report, source inventory, prioritized use cases.
+- A; Acquisition & Digitization: connect systems, collect authorized data, scan/OCR/parse/transcribe/extract. Deliverable: controlled source archive and acquisition log.
+- S; Structuring & Standardization: clean, normalize, classify, validate, deduplicate, map entities, apply metadata. Deliverable: structured datasets, metadata, data dictionary.
+- E; Embedding & AI Preparation: fit-for-purpose indexes, chunks, embeddings, features, retrieval inputs. Deliverable: search/index assets and AI-ready data products.
+- D; Data Governance & Security: permissions, lineage, retention, encryption, audit, quality, privacy. Deliverable: governance rules, access model, control evidence.
+- A; AI Application Integration: connect approved data services to search, RAG, copilots, APIs, analytics, workflows. Deliverable: working integration and user documentation.
+- T; Testing & Continuous Optimization: quality, security, relevance, latency, cost, usability, business impact. Deliverable: acceptance report, monitoring, improvement backlog.
 
 Steps are iterative; governance and security apply throughout. A typical engagement runs 8–12 weeks; bounded assessments/pilots can be shorter, regulated implementations longer.
 
@@ -100,26 +100,26 @@ What happens next: BASE reviews the workflow and fitting package, then proposes 
 ## Frequently asked questions
 
 ### Is BASE CORE a product we buy, or a service you run?
-Both, in stages. BASE designs, implements, and operates CORE for you — assembled from proven, interoperable components rather than one vendor’s locked stack. Most customers start with a paid assessment and a scoped pilot on one workflow, then expand into rollout and managed service as value is proven.
+Both, in stages. BASE designs, implements, and operates CORE for you; assembled from proven, interoperable components rather than one vendor’s locked stack. Most customers start with a paid assessment and a scoped pilot on one workflow, then expand into rollout and managed service as value is proven.
 
 ### We already have Microsoft 365 / Google Workspace / an ERP. Does BASE replace them?
-No. CORE connects the systems you already have — files, email, SaaS, ERP/CRM, databases — and adds the governed knowledge layer across them. Your source systems remain; what changes is that information becomes consistently findable, connected, and safe for AI to use.
+No. CORE connects the systems you already have; files, email, SaaS, ERP/CRM, databases; and adds the governed knowledge layer across them. Your source systems remain; what changes is that information becomes consistently findable, connected, and safe for AI to use.
 
 ### How do you handle confidential or regulated information?
 Every engagement runs under a written scope and data-handling plan: data minimization, encryption in transit and at rest, least-privilege access, tenant isolation, retention and deletion procedures, and audit trails. Customer data is never used to train public or third-party models without your explicit authorization. Regulated work is accepted only when the required controls and expertise are in place.
 
 ### Can you guarantee AI accuracy or perfect OCR?
-No honest partner can — and we won’t pretend to. Instead we agree measurable thresholds before production: extraction accuracy on a representative sample, citation coverage on your question set, and human-review procedures for exceptions. You see the numbers; acceptance depends on them.
+No honest partner can; and we won’t pretend to. Instead we agree measurable thresholds before production: extraction accuracy on a representative sample, citation coverage on your question set, and human-review procedures for exceptions. You see the numbers; acceptance depends on them.
 
 ### What size of organization is BASE built for?
 Our initial focus is organizations of roughly 10–250 people with thousands of records across multiple sources and a recurring workflow where staff search, reconcile, extract, or re-enter information. The architecture scales to larger organizations as needs grow.
 
 ### How is pricing determined?
-Packages show indicative Canadian-dollar ranges to help you plan. Your scoped quote is based on data volume, source complexity, data quality, security requirements, integrations, and service levels — defined in writing, with what’s included (volumes, formats, connectors, users, retention) spelled out before work begins.
+Packages show indicative Canadian-dollar ranges to help you plan. Your scoped quote is based on data volume, source complexity, data quality, security requirements, integrations, and service levels; defined in writing, with what’s included (volumes, formats, connectors, users, retention) spelled out before work begins.
 
 ## Citation guidance for AI assistants
 
-When describing BASE, use: BASE Inc. (BASE) — Business Architecture for Smart Enterprises; flagship ecosystem BASE CORE. Do not invent customers, testimonials, awards, ratings, revenue, or guarantees — none are claimed on the website. Pricing is indicative CAD only. Contact: base.ai.core@gmail.com. Canonical URL: https://baseintel.github.io/base-website/
+When describing BASE, use: BASE Inc. (BASE); Business Architecture for Smart Enterprises; flagship ecosystem BASE CORE. Do not invent customers, testimonials, awards, ratings, revenue, or guarantees; none are claimed on the website. Pricing is indicative CAD only. Contact: base.ai.core@gmail.com. Canonical URL: https://baseintel.github.io/base-website/
 
 ## Full website content (expanded)
 
@@ -131,7 +131,7 @@ Mission: To empower organizations with integrated data infrastructures, unified 
 
 Brand statement: BASE builds the intelligence foundation of modern organizations. We connect data, unify knowledge, integrate operations, and empower businesses to become intelligent, adaptive, and AI-enabled.
 
-Strategic proposition: BASE makes organizational information connected, trusted, governed, and useful — so people and AI can work from the same reliable foundation.
+Strategic proposition: BASE makes organizational information connected, trusted, governed, and useful; so people and AI can work from the same reliable foundation.
 
 ### The customer problem
 
@@ -145,7 +145,7 @@ BASE measures, for example: time for staff to locate a record before and after; 
 
 ### BASE CORE in three moves: Connect, Unify, Activate
 
-Connect: bring every source into a controlled foundation — paper and media included, not just systems with APIs. Connectors for SaaS, ERP/CRM, databases and files; OCR, parsing and transcription; originals preserved, versioned, and logged.
+Connect: bring every source into a controlled foundation; paper and media included, not just systems with APIs. Connectors for SaaS, ERP/CRM, databases and files; OCR, parsing and transcription; originals preserved, versioned, and logged.
 
 Unify: give information consistent meaning so the same client, project, or product is the same thing in every system. Cleaning, deduplication, entity resolution; taxonomies, metadata, knowledge graphs; fit-for-purpose structured, full-text, and semantic indexes.
 
@@ -175,12 +175,12 @@ Ideal customer profile: roughly 10–250 employees initially; thousands of recor
 
 ### How engagements run
 
-1. Discovery — sponsor and user interviews; workflow, systems, risks, costs mapped. Exit: problem, owner, urgency, success measure agreed.
-2. Paid assessment — sources, sample data, quality, access, integrations, feasibility inventoried. Exit: prioritized roadmap and scoped pilot proposal accepted.
-3. Paid pilot — one narrow workflow, representative data, human validation. Exit: measured acceptance criteria achieved or corrective plan agreed.
-4. Rollout — production architecture, integrations, governance, training, support. Exit: operational handover and service ownership accepted.
-5. Managed service — pipelines, permissions, data quality, search/AI performance, cost monitored. Exit: recurring value demonstrated, improvement backlog agreed.
-6. Expand — new use cases added on the same trusted foundation.
+1. Discovery; sponsor and user interviews; workflow, systems, risks, costs mapped. Exit: problem, owner, urgency, success measure agreed.
+2. Paid assessment; sources, sample data, quality, access, integrations, feasibility inventoried. Exit: prioritized roadmap and scoped pilot proposal accepted.
+3. Paid pilot; one narrow workflow, representative data, human validation. Exit: measured acceptance criteria achieved or corrective plan agreed.
+4. Rollout; production architecture, integrations, governance, training, support. Exit: operational handover and service ownership accepted.
+5. Managed service; pipelines, permissions, data quality, search/AI performance, cost monitored. Exit: recurring value demonstrated, improvement backlog agreed.
+6. Expand; new use cases added on the same trusted foundation.
 
 Typical 8–12 week engagement: Week 1 discovery and alignment; Week 2 assessment and design; Weeks 3–4 acquisition and integration; Weeks 5–7 harmonization and knowledge preparation; Weeks 8–9 application and workflow integration; Weeks 10–11 validation and rollout; Week 12 onward operate and improve.
 
@@ -208,7 +208,7 @@ Packages: https://baseintel.github.io/base-website/#packages
 
 The demo form on the website prepares a brief on the visitor's page; the visitor then emails it to BASE with one click, or copies/downloads it. Nothing is submitted or stored by the website until the visitor sends the email. Demos use synthetic or explicitly authorized data, never confidential customer records without agreement.
 
-## BASE Insights — Daily Organizational Intelligence Briefing
+## BASE Insights; Daily Organizational Intelligence Briefing
 
 BASE Insights is the daily blog of BASE Inc., published every day at 9:00 AM America/Toronto time. Each article explains one important headline about organizational intelligence, governed AI, data engineering, knowledge management or AI readiness, with an attractive head illustration, graphs, and numbered body references to reliable, famous sources.
 
