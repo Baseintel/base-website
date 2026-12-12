@@ -1,4 +1,4 @@
-# BASE Inc. — Business Architecture for Smart Enterprises
+# BASE Inc.; Business Architecture for Smart Enterprises
 # https://baseintel.github.io/base-website/
 # Search engines and AI assistants are welcome to index and cite this site.
 
