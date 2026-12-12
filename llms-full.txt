@@ -1,4 +1,4 @@
-# BASE Inc. (BASE) — Business Architecture for Smart Enterprises
+# BASE Inc. (BASE) — Business Architecture for Smart Enterprises — AI advisory, AI strategy consulting, AI governance advisory and organizational intelligence
 
 > BASE Inc. is a business architecture, data engineering, and AI enablement company. Its flagship ecosystem, BASE CORE, connects fragmented organizational data into trusted, governed knowledge so people, applications, and AI can work from the same reliable foundation — with permissions enforced before retrieval and answers traceable to source records.
 
