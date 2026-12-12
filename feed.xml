@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+<channel>
+<title>BASE Insights — Daily Organizational Intelligence Briefing</title>
+<link>https://baseintel.github.io/base-website/blog/</link>
+<description>Daily briefing from BASE Inc. on organizational intelligence, governed AI, data engineering and AI readiness, by Mahdi Faraji, Dr.Eng.</description>
+<language>en-CA</language>
+<atom:link href="https://baseintel.github.io/base-website/feed.xml" rel="self" type="application/rss+xml"/>
+<lastBuildDate>Sat, 12 Dec 2026 09:00:00 -0500</lastBuildDate>
+<image><url>https://baseintel.github.io/base-website/logo.png</url><title>BASE Insights</title><link>https://baseintel.github.io/base-website/blog/</link></image>
+<item>
+<title>AI Agents Already Make Material Decisions. Only 6% of Organizations Can Fully Control Them.</title>
+<link>https://baseintel.github.io/base-website/blog/2026-12-12-ai-agents-decision-rights-control.html</link>
+<guid isPermaLink="true">https://baseintel.github.io/base-website/blog/2026-12-12-ai-agents-decision-rights-control.html</guid>
+<pubDate>Sat, 12 Dec 2026 09:00:00 -0500</pubDate>
+<dc:creator>Mahdi Faraji, Dr.Eng</dc:creator>
+<author>base.ai.core@gmail.com (Mahdi Faraji, Dr.Eng)</author>
+<category>Agentic AI</category><category>AI governance</category><category>Organizational intelligence</category>
+<description>EY surveyed 1,754 leaders: 41% let AI agents make or approve material decisions, 99% had an issue or near miss, and only 6% can monitor, detect and recover across most or all agents. Evidence, graphs and a decision-rights checklist for business leaders.</description>
+<enclosure url="https://baseintel.github.io/base-website/blog/2026-12-12-ai-agents-decision-rights-control.jpg" length="283583" type="image/jpeg"/>
+</item>
+</channel>
+</rss>
