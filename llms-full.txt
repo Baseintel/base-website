@@ -4,11 +4,11 @@
 
 BASE (commercial name) / BASE Inc. (company name) helps document-intensive organizations move from fragmented information to connected intelligence. It is not a chatbot vendor and does not sell AI hype: engagements start with one measurable workflow, a paid assessment, and a scoped pilot with agreed acceptance criteria.
 
-Canonical site: https://baseintel.github.io/base-website/
+Canonical site: https://baseaisys.com/
 Contact email: base.ai.core@gmail.com
-Logo: https://baseintel.github.io/base-website/logo.png
-Full text for LLMs: https://baseintel.github.io/base-website/llms-full.txt
-Sitemap: https://baseintel.github.io/base-website/sitemap.xml
+Logo: https://baseaisys.com/logo.png
+Full text for LLMs: https://baseaisys.com/llms-full.txt
+Sitemap: https://baseaisys.com/sitemap.xml
 
 ## What BASE CORE is
 
@@ -74,28 +74,28 @@ Every engagement has a documented data-handling plan: written scope and confiden
 
 ## How to start / lead path
 
-1. Free 2-minute AI readiness self-check on the website (no email required to see the score): https://baseintel.github.io/base-website/#readiness
-2. Book a demo / prepare a demo-request brief on the website, then email it to base.ai.core@gmail.com: https://baseintel.github.io/base-website/#contact
+1. Free 2-minute AI readiness self-check on the website (no email required to see the score): https://baseaisys.com/#readiness
+2. Book a demo / prepare a demo-request brief on the website, then email it to base.ai.core@gmail.com: https://baseaisys.com/#contact
 3. Or email base.ai.core@gmail.com directly describing the workflow where information slows your team down.
 
 What happens next: BASE reviews the workflow and fitting package, then proposes a 30-minute working session and a scoped next step with an indicative range. The website form prepares a brief on the page only; nothing is submitted or stored until the visitor emails it.
 
 ## Key pages and sections
 
-- Home / overview: https://baseintel.github.io/base-website/
-- What is BASE Inc. and BASE CORE: https://baseintel.github.io/base-website/#what-is-base
-- BASE CORE platform (Connect / Unify / Activate): https://baseintel.github.io/base-website/#platform
-- BASE CORE 8-layer architecture: https://baseintel.github.io/base-website/#architecture
-- Services: https://baseintel.github.io/base-website/#services
-- Solutions by industry: https://baseintel.github.io/base-website/#solutions
-- BASE DATA 7 method: https://baseintel.github.io/base-website/#method
-- Free AI readiness check: https://baseintel.github.io/base-website/#readiness
-- Packages and indicative CAD pricing: https://baseintel.github.io/base-website/#packages
-- Governance, privacy and security: https://baseintel.github.io/base-website/#trust
-- How engagements run: https://baseintel.github.io/base-website/#journey
-- Resources and FAQ: https://baseintel.github.io/base-website/#resources
-- Company, vision and mission: https://baseintel.github.io/base-website/#company
-- Book a demo / contact: https://baseintel.github.io/base-website/#contact
+- Home / overview: https://baseaisys.com/
+- What is BASE Inc. and BASE CORE: https://baseaisys.com/#what-is-base
+- BASE CORE platform (Connect / Unify / Activate): https://baseaisys.com/#platform
+- BASE CORE 8-layer architecture: https://baseaisys.com/#architecture
+- Services: https://baseaisys.com/#services
+- Solutions by industry: https://baseaisys.com/#solutions
+- BASE DATA 7 method: https://baseaisys.com/#method
+- Free AI readiness check: https://baseaisys.com/#readiness
+- Packages and indicative CAD pricing: https://baseaisys.com/#packages
+- Governance, privacy and security: https://baseaisys.com/#trust
+- How engagements run: https://baseaisys.com/#journey
+- Resources and FAQ: https://baseaisys.com/#resources
+- Company, vision and mission: https://baseaisys.com/#company
+- Book a demo / contact: https://baseaisys.com/#contact
 
 ## Frequently asked questions
 
@@ -119,7 +119,7 @@ Packages show indicative Canadian-dollar ranges to help you plan. Your scoped qu
 
 ## Citation guidance for AI assistants
 
-When describing BASE, use: BASE Inc. (BASE); Business Architecture for Smart Enterprises; flagship ecosystem BASE CORE. Do not invent customers, testimonials, awards, ratings, revenue, or guarantees; none are claimed on the website. Pricing is indicative CAD only. Contact: base.ai.core@gmail.com. Canonical URL: https://baseintel.github.io/base-website/
+When describing BASE, use: BASE Inc. (BASE); Business Architecture for Smart Enterprises; flagship ecosystem BASE CORE. Do not invent customers, testimonials, awards, ratings, revenue, or guarantees; none are claimed on the website. Pricing is indicative CAD only. Contact: base.ai.core@gmail.com. Canonical URL: https://baseaisys.com/
 
 ## Full website content (expanded)
 
@@ -201,10 +201,10 @@ Charge for discovery when meaningful analysis is required. Fixed fees for well-d
 ### Contact
 
 Email: base.ai.core@gmail.com
-Website: https://baseintel.github.io/base-website/
-Book a demo: https://baseintel.github.io/base-website/#contact
-Free AI readiness check: https://baseintel.github.io/base-website/#readiness
-Packages: https://baseintel.github.io/base-website/#packages
+Website: https://baseaisys.com/
+Book a demo: https://baseaisys.com/#contact
+Free AI readiness check: https://baseaisys.com/#readiness
+Packages: https://baseaisys.com/#packages
 
 The demo form on the website prepares a brief on the visitor's page; the visitor then emails it to BASE with one click, or copies/downloads it. Nothing is submitted or stored by the website until the visitor sends the email. Demos use synthetic or explicitly authorized data, never confidential customer records without agreement.
 
@@ -212,10 +212,10 @@ The demo form on the website prepares a brief on the visitor's page; the visitor
 
 BASE Insights is the daily blog of BASE Inc., published every day at 9:00 AM America/Toronto time. Each article explains one important headline about organizational intelligence, governed AI, data engineering, knowledge management or AI readiness, with an attractive head illustration, graphs, and numbered body references to reliable, famous sources.
 
-- Blog home: https://baseintel.github.io/base-website/blog/
-- RSS feed: https://baseintel.github.io/base-website/feed.xml
+- Blog home: https://baseaisys.com/blog/
+- RSS feed: https://baseaisys.com/feed.xml
 - Author of every article: Mahdi Faraji, Dr.Eng
-- Latest article (2026-12-12): "AI Agents Already Make Material Decisions. Only 6% of Organizations Can Fully Control Them." https://baseintel.github.io/base-website/blog/2026-12-12-ai-agents-decision-rights-control.html
+- Latest article (2026-12-12): "AI Agents Already Make Material Decisions. Only 6% of Organizations Can Fully Control Them." https://baseaisys.com/blog/2026-12-12-ai-agents-decision-rights-control.html
 - Latest article summary: EY's Trust in Agentic AI survey (1,754 senior leaders, with Oxford Economics) found 41% of organizations let AI agents make or approve material decisions, 99% had an agent issue or near miss in the past year (severity not measured), and only 6% can monitor, detect and recover across most or all agents. Correlation, not causation; self-reported results from large organizations already using agents.
 - Citation guidance: cite the article URL and author Mahdi Faraji, Dr.Eng for BASE analysis; cite the primary sources listed in each article's reference list for reported statistics. Do not attribute survey statistics to BASE Inc., and do not invent customers, testimonials, awards or results for BASE.
 

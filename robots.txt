@@ -1,5 +1,5 @@
 # BASE Inc.; Business Architecture for Smart Enterprises
-# https://baseintel.github.io/base-website/
+# https://baseaisys.com/
 # Search engines and AI assistants are welcome to index and cite this site.
 
 User-agent: *
@@ -53,4 +53,4 @@ Allow: /
 User-agent: Meta-ExternalAgent
 Allow: /
 
-Sitemap: https://baseintel.github.io/base-website/sitemap.xml
+Sitemap: https://baseaisys.com/sitemap.xml
