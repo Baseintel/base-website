@@ -2,7 +2,7 @@
 
 > BASE Inc. is a business architecture, data engineering, and AI enablement company. Its flagship ecosystem, BASE CORE, connects fragmented organizational data into trusted, governed knowledge so people, applications, and AI can work from the same reliable foundation; with permissions enforced before retrieval and answers traceable to source records.
 
-BASE (commercial name) / BASE Inc. (company name) helps document-intensive organizations move from fragmented information to connected intelligence. It is not a chatbot vendor and does not sell AI hype: engagements start with one measurable workflow, a paid assessment, and a scoped pilot with agreed acceptance criteria.
+BASE (commercial name) / BASE Inc. (company name) helps document-intensive organizations move from fragmented information to connected intelligence. It is not a chatbot vendor and does not sell AI hype: engagements start with one measurable workflow, an assessment, and a scoped pilot with agreed acceptance criteria.
 
 Canonical site: https://baseaisys.com/
 Contact email: info@baseaisys.com
@@ -101,7 +101,7 @@ What happens next: BASE reviews the workflow and fitting package, then proposes 
 ## Frequently asked questions
 
 ### Is BASE CORE a product we buy, or a service you run?
-Both, in stages. BASE designs, implements, and operates CORE for you; assembled from proven, interoperable components rather than one vendor’s locked stack. Most customers start with a paid assessment and a scoped pilot on one workflow, then expand into rollout and managed service as value is proven.
+Both, in stages. BASE designs, implements, and operates CORE for you; assembled from proven, interoperable components rather than one vendor’s locked stack. Most customers start with an assessment and a scoped pilot on one workflow, then expand into rollout and managed service as value is proven.
 
 ### We already have Microsoft 365 / Google Workspace / an ERP. Does BASE replace them?
 No. CORE connects the systems you already have; files, email, SaaS, ERP/CRM, databases; and adds the governed knowledge layer across them. Your source systems remain; what changes is that information becomes consistently findable, connected, and safe for AI to use.
