@@ -274,8 +274,8 @@ footer{background:var(--navy);color:#c7d8e8;padding:44px 0}footer a{color:#7fe3c
     return 'I can help with BASE services, BASE CORE and its 8 layers, BASE DATA 7, AI readiness, packages and pricing, timeline, industries, security and governance, data sources and OCR, existing systems, the BASE App, BASE Insights, and booking a demo.\n\nFor a specific question, email <a href="mailto:info@baseaisys.com?subject=Question%20for%20BASE">info@baseaisys.com</a> and include your organization, current systems, document volume, and the workflow you want to improve.';
 }
   var IDEAS_KEY='baseIdeasV1';
-  /* Automatic email notifications via FormSubmit (free, no signup): https://formsubmit.co/ajax/info@baseaisys.com . The first submission triggers an activation email to info@baseaisys.com; BASE must click Activate Form before deliveries start. After activation, FormSubmit emails a random-string alias endpoint; replace NOTIFY_URL with it so the address is not in page source. */
-  var NOTIFY_URL='https://formsubmit.co/ajax/info@baseaisys.com';
+  /* Automatic email notifications via FormSubmit: activated alias endpoint below. */
+  var NOTIFY_URL='https://formsubmit.co/ajax/68fa7e5e5dba5244d4ee9e9e268a5615';
   var chatLog=[];
   function stripTags(t){return String(t).replace(/<[^>]*>/g,'').replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&amp;/g,'&')}
   function notifyBase(subject,fields){var body={'_subject':subject,'_template':'table'};for(var k in fields)body[k]=fields[k];return fetch(NOTIFY_URL,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(body)}).then(function(r){return r.json().then(function(d){var m=String((d&&d.message)||'');if(m.indexOf('Activation')>-1)return 'activation';return (d&&String(d.success)==='true')?'ok':'fail'}).catch(function(){return r.ok?'ok':'fail'})}).catch(function(){return 'fail'})}
@@ -285,7 +285,7 @@ footer{background:var(--navy);color:#c7d8e8;padding:44px 0}footer a{color:#7fe3c
   function saveIdeas(list){try{localStorage.setItem(IDEAS_KEY,JSON.stringify(list))}catch(e){}}
   function escHtml(t){return String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
 function isIdea(q){var s=' '+q.toLowerCase().replace(/-/g,' ')+' ';
-  if(/^ (add a|add an|add the) /.test(s)) return true;
+  if(/^ add [a-z]+ /.test(s)) return true;
   if(/(^|[^a-z])(idea|ideas|innovation|innovations|innovative|suggestion|suggestions|feature request|feature requests|new feature|new features|enhancement|enhancements|improvement|improvements|could you add|can you add|you should add|what if you|have an idea|my idea|my suggestion|my innovation|would be great|it would help|i wish|we wish|please add|please include|need a|needs a|would like a|support for)([^a-z]|$)/.test(s)) return true;
   if(/(improve the|improve your)/.test(s) && /(idea|suggestion|feature|add|wish|would be great|should|could you)/.test(s)) return true;
   return false}
