@@ -5,6 +5,10 @@
 <link>https://baseaisys.com/blog/</link>
 <description>Daily briefing from BASE Inc. on organizational intelligence, governed AI, data engineering and AI readiness, by Mahdi Faraji, Dr.Eng.</description>
 <language>en-CA</language>
+<copyright>BASE Inc.</copyright>
+<managingEditor>info@baseaisys.com (BASE Inc.)</managingEditor>
+<category>AI advisory</category>
+<ttl>1440</ttl>
 <atom:link href="https://baseaisys.com/feed.xml" rel="self" type="application/rss+xml"/>
 <lastBuildDate>Sun, 13 Dec 2026 09:00:00 -0500</lastBuildDate>
 <image><url>https://baseaisys.com/logo.png</url><title>BASE Insights</title><link>https://baseaisys.com/blog/</link></image>

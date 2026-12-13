@@ -1,6 +1,7 @@
 # BASE Inc.; Business Architecture for Smart Enterprises
 # https://baseaisys.com/
 # Search engines and AI assistants are welcome to index and cite this site.
+# LLM-friendly summary: https://baseaisys.com/llms.txt
 
 User-agent: *
 Allow: /
@@ -51,6 +52,16 @@ User-agent: Applebot-Extended
 Allow: /
 
 User-agent: Meta-ExternalAgent
+Allow: /
+
+
+User-agent: Meta-ExternalFetcher
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Amazonbot
 Allow: /
 
 Sitemap: https://baseaisys.com/sitemap.xml
