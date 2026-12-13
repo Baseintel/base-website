@@ -122,26 +122,26 @@ footer{background:var(--navy);color:#c7d8e8;padding:44px 0}footer a{color:#7fe3c
 #baseAgentBtn .ba-avatar{width:38px;height:38px;border-radius:50%;background:#f3f5f7;display:grid;place-items:center;overflow:hidden;flex:0 0 auto}
 #baseAgentBtn .ba-avatar img{width:30px;height:30px;object-fit:contain}
 #baseAgentBtn .ba-dot{width:9px;height:9px;border-radius:50%;background:#2dd4bf;box-shadow:0 0 0 3px rgba(45,212,191,.25)}
-#baseAgentPanel{position:fixed;right:22px;bottom:92px;z-index:9999;width:min(390px,calc(100vw - 28px));height:min(620px,calc(100dvh - 120px));display:none;flex-direction:column;background:#f3f5f7;border:1px solid #d7dde5;border-radius:24px;box-shadow:0 28px 70px rgba(31,41,55,.30);overflow:hidden;font-family:Inter,system-ui,sans-serif;color:#1f2937}
+#baseAgentPanel{box-sizing:border-box;padding:0!important;margin:0!important;position:fixed;right:22px;bottom:92px;z-index:9999;width:min(390px,calc(100vw - 28px));height:min(620px,calc(100dvh - 120px));display:none;flex-direction:column;background:#f3f5f7;border:1px solid #d7dde5;border-radius:24px;box-shadow:0 28px 70px rgba(31,41,55,.30);overflow:hidden;font-family:Inter,system-ui,sans-serif;color:#1f2937}
 #baseAgentPanel.open{display:flex}
-.ba-head{background:#374151;color:#fff;padding:18px;display:flex;gap:12px;align-items:center}
+.ba-head{flex:0 0 auto;margin:0;background:#374151;color:#fff;padding:18px;display:flex;gap:12px;align-items:center}
 .ba-head img{width:44px;height:44px;object-fit:contain;background:#f3f5f7;border-radius:14px;padding:5px}
 .ba-head h2{font-size:18px;margin:0;line-height:1.2}
 .ba-head p{margin:3px 0 0;color:#d1d5db;font-size:13px}
 .ba-close{margin-left:auto;background:transparent;border:0;color:#fff;font-size:26px;cursor:pointer;line-height:1}
-.ba-msgs{flex:1;overflow:auto;padding:18px;display:flex;flex-direction:column;gap:12px}
+.ba-msgs{flex:1 1 auto;min-height:0;overflow:auto;padding:18px;display:flex;flex-direction:column;gap:12px}
 .ba-msg{max-width:88%;padding:12px 14px;border-radius:18px;font-size:14.5px;line-height:1.55;white-space:pre-line}
 .ba-msg.bot{background:#fff;border:1px solid #e2e8f0;border-bottom-left-radius:6px;align-self:flex-start}
 .ba-msg.user{background:#0f766e;color:#fff;border-bottom-right-radius:6px;align-self:flex-end}
 .ba-msg a{color:#0f766e;font-weight:650}
-.ba-quick{display:flex;flex-wrap:wrap;gap:8px;padding:0 18px 12px}
+.ba-quick{flex:0 0 auto;margin:0;display:flex;flex-wrap:wrap;gap:8px;padding:0 18px 12px}
 .ba-quick button{border:1px solid #cbd5e1;background:#fff;color:#374151;border-radius:999px;padding:8px 11px;font:600 13px Inter,system-ui,sans-serif;cursor:pointer}
 .ba-quick button:hover{border-color:#0f766e;color:#0f766e}
-.ba-form{display:flex;gap:9px;padding:14px;border-top:1px solid #e2e8f0;background:#fff}
+.ba-form{flex:0 0 auto;margin:0;display:flex;gap:9px;padding:14px;border-top:1px solid #e2e8f0;background:#fff}
 .ba-form input{flex:1;border:1px solid #cbd5e1;border-radius:999px;padding:12px 15px;font:15px Inter,system-ui,sans-serif;outline:none;min-width:0}
 .ba-form input:focus{border-color:#0f766e;box-shadow:0 0 0 3px rgba(15,118,110,.15)}
 .ba-form button{border:0;border-radius:999px;background:#374151;color:#fff;padding:0 18px;font:700 14px Inter,system-ui,sans-serif;cursor:pointer}
-.ba-note{padding:0 18px 12px;background:#fff;color:#6b7280;font-size:11.5px;line-height:1.4}
+.ba-note{flex:0 0 auto;margin:0;padding:8px 18px 0;background:#fff;color:#6b7280;font-size:11.5px;line-height:1.4}
 @media(max-width:640px){#baseAgentBtn{right:14px;bottom:14px}#baseAgentPanel{right:14px;bottom:84px}}
 </style>
 <button id="baseAgentBtn" aria-label="Open BASE customer service agent" aria-expanded="false">
@@ -156,11 +156,11 @@ footer{background:var(--navy);color:#c7d8e8;padding:44px 0}footer a{color:#7fe3c
   </div>
   <div class="ba-msgs" id="baseAgentMsgs" aria-live="polite"></div>
   <div class="ba-quick" id="baseAgentQuick"></div>
+  <div class="ba-note">Instant answers from BASE website information. For a scoped answer, email <a href="mailto:info@baseaisys.com">info@baseaisys.com</a>.</div>
   <form class="ba-form" id="baseAgentForm">
     <input id="baseAgentInput" autocomplete="off" placeholder="Ask about services, pricing, readiness..." aria-label="Your question">
     <button type="submit">Send</button>
   </form>
-  <div class="ba-note">Instant answers from BASE website information. For a scoped answer, email <a href="mailto:info@baseaisys.com">info@baseaisys.com</a>.</div>
 </section>
 <script>
 (function(){
