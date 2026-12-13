@@ -16,4 +16,10 @@
     <lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
     <image:image><image:loc>https://baseaisys.com/blog/2026-12-12-ai-agents-decision-rights-control.jpg</image:loc><image:title>BASE illustration of a glowing AI core with connected cubes and documents passing through a governed control gate</image:title><image:caption>BASE illustration, not a news photograph.</image:caption></image:image>
   </url>
+  <url>
+    <loc>https://baseaisys.com/app/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>

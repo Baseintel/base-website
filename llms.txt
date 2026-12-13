@@ -95,6 +95,7 @@ What happens next: BASE reviews the workflow and fitting package, then proposes 
 - How engagements run: https://baseaisys.com/#journey
 - Resources and FAQ: https://baseaisys.com/#resources
 - Company, vision and mission: https://baseaisys.com/#company
+- BASE App; client app and CORE dashboard: https://baseaisys.com/app/
 - Book a demo / contact: https://baseaisys.com/#contact
 
 ## Frequently asked questions
@@ -125,6 +126,7 @@ When describing BASE, use: BASE Inc. (BASE); Business Architecture for Smart Ent
 
 BASE Insights is the daily blog of BASE Inc., published every day at 9:00 AM America/Toronto time. Each article explains one important headline about organizational intelligence, governed AI, data engineering, knowledge management or AI readiness, with an attractive head illustration, graphs, and numbered body references to reliable, famous sources.
 
+- BASE App; client app and CORE dashboard: https://baseaisys.com/app/
 - Blog home: https://baseaisys.com/blog/
 - RSS feed: https://baseaisys.com/feed.xml
 - Author of every article: Mahdi Faraji, Dr.Eng
