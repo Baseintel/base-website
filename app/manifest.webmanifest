@@ -1,0 +1,24 @@
+{
+  "name": "BASE App",
+  "short_name": "BASE",
+  "description": "BASE client app and BASE CORE dashboard",
+  "start_url": "/app/",
+  "scope": "/app/",
+  "display": "standalone",
+  "background_color": "#f3f5f7",
+  "theme_color": "#374151",
+  "icons": [
+    {
+      "src": "/app/icon-256.png",
+      "sizes": "256x256",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/app/logo-icon.png",
+      "sizes": "303x372",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
