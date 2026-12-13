@@ -1299,7 +1299,7 @@ document.getElementById('assistantIdeasBtn').addEventListener('click',function()
 document.getElementById('assistantIdeasBack').addEventListener('click',function(){toggleIdeas(false)});
 document.getElementById('assistantIdeasCopy').addEventListener('click',copyIdeas);
 document.getElementById('assistantIdeasEmail').addEventListener('click',emailAllIdeas);
-document.getElementById('assistantIdeasClear').addEventListener('click',function(){if(!confirm('Clear all saved ideas in this browser?'))return;saveIdeas([]);renderIdeas()});
+document.getElementById('assistantIdeasClear').addEventListener('click',clearIdeas);
 renderIdeas();
 function assistantReply(q){
   var s=' '+q.toLowerCase().replace(/[^a-z0-9 ]/g,' ')+' ';
@@ -1364,11 +1364,14 @@ function saveIdeas(list){try{localStorage.setItem(IDEAS_KEY,JSON.stringify(list)
 function isIdea(q){var s=' '+q.toLowerCase().replace(/-/g,' ')+' ';return /(^|[^a-z])(idea|ideas|innovation|innovations|innovative|suggestion|suggestions|feature request|feature requests|new feature|new features|enhancement|enhancements|improve the|improve your|improvement|improvements|could you add|can you add|you should add|what if you|have an idea|my idea|my suggestion|my innovation|would be great|it would help|i wish|we wish)([^a-z]|$)/.test(s)}
 function ideaMailto(idea){return 'mailto:info@baseaisys.com?subject='+encodeURIComponent('Customer idea via BASE Assistant')+'&body='+encodeURIComponent(idea.text+'\n\nPage: '+idea.page+'\nDate: '+idea.date)}
 function renderIdeas(){var list=loadIdeas();var c=document.getElementById('assistantIdeasCount');if(c)c.textContent=list.length;var t=document.getElementById('assistantIdeasTotal');if(t)t.textContent=list.length+(list.length===1?' saved':' saved');var el=document.getElementById('assistantIdeasList');if(!el)return;el.innerHTML=list.length?list.map(function(x){return '<div class="as-idea"><time>'+esc(x.date)+'</time><p>'+esc(x.text)+'</p><span>'+esc(x.page)+'</span><a href="'+ideaMailto(x)+'">Email this idea</a></div>'}).join(''):'<p class="as-ideas-empty">No ideas saved yet.</p>'}
-function captureIdea(q){if(!isIdea(q)||q.trim().length<12)return null;var list=loadIdeas();var idea={text:q.trim(),date:new Date().toLocaleString('en-CA',{dateStyle:'medium',timeStyle:'short'}),page:location.pathname||'/'};list.unshift(idea);saveIdeas(list.slice(0,100));renderIdeas();return idea}
+function captureIdea(q){if(!isIdea(q)||q.trim().length<12)return null;var list=loadIdeas();var idea={text:q.trim(),date:new Date().toLocaleString('en-CA',{dateStyle:'medium',timeStyle:'short'}),page:location.pathname||'/'};list.unshift(idea);saveIdeas(list.slice(0,100));resetClearUndo();renderIdeas();return idea}
 function toggleIdeas(show){var v=document.getElementById('assistantIdeas');var open=typeof show==='boolean'?show:!v.classList.contains('open');v.classList.toggle('open',open);msgs.style.display=open?'none':'';chips.style.display=open?'none':'';document.getElementById('asForm').style.display=open?'none':'';if(open)renderIdeas()}
 function fallbackCopy(text){var t=document.createElement('textarea');t.value=text;document.body.appendChild(t);t.select();try{document.execCommand('copy')}catch(e){}document.body.removeChild(t)}
 function copyIdeas(){var list=loadIdeas();if(!list.length)return;var text=list.map(function(x,i){return (i+1)+'. '+x.text+'\nDate: '+x.date+'\nPage: '+x.page}).join('\n\n');function done(){var b=document.getElementById('assistantIdeasCopy');if(b){b.textContent='Copied';setTimeout(function(){b.textContent='Copy all'},1600)}}if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(done,function(){fallbackCopy(text);done()})}else{fallbackCopy(text);done()}}
 function emailAllIdeas(){var list=loadIdeas();if(!list.length)return;var body=list.map(function(x,i){return (i+1)+'. '+x.text+'\nDate: '+x.date+'\nPage: '+x.page}).join('\n\n---\n\n');location.href='mailto:info@baseaisys.com?subject='+encodeURIComponent('Customer idea via BASE Assistant')+'&body='+encodeURIComponent(body)}
+var clearedIdeasBackup=null, clearUndoTimer=null;
+function resetClearUndo(){if(clearUndoTimer){clearTimeout(clearUndoTimer);clearUndoTimer=null}clearedIdeasBackup=null;var b=document.getElementById('assistantIdeasClear');if(b)b.textContent='Clear'}
+function clearIdeas(){var b=document.getElementById('assistantIdeasClear');if(!b)return;if(clearedIdeasBackup){clearTimeout(clearUndoTimer);clearUndoTimer=null;saveIdeas(clearedIdeasBackup);clearedIdeasBackup=null;b.textContent='Clear';renderIdeas();return}var list=loadIdeas();if(!list.length)return;clearedIdeasBackup=list;saveIdeas([]);renderIdeas();b.textContent='Undo';clearUndoTimer=setTimeout(resetClearUndo,6000)}
 function askAssistant(q){
   if(!q.trim())return;
   addMsg(esc(q),'me');
