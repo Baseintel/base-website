@@ -437,6 +437,117 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
  body{padding-bottom:92px}
 }
 @media(max-width:640px){.definition-grid{grid-template-columns:1fr}.definition-sec{padding:48px 0}}
+
+/* app first page vars */
+:root{--cyan:#0098d8;--cyan-bright:#19b8ee}
+.app-top,.welcome-bar,.first-page{--navy:#0a1a2f;--ink:#16283d;--muted:#54687e;--faint:#7c8fa5}
+.app-logo{background:transparent!important}
+.app-logo img{background:transparent!important}
+/* ---------- app-style first page ---------- */
+.app-top{background:linear-gradient(120deg,#0a1e38 0%,#0d2748 55%,#0a3a5c 115%);color:#dbe8f5;position:relative;z-index:60}
+.app-top .wrap{padding-top:18px;padding-bottom:18px}
+.app-top-row{display:flex;align-items:center;gap:30px}
+.app-logo{display:inline-grid;place-items:center;background:transparent;flex:none}
+.app-logo img{height:84px;width:auto;display:block;background:transparent;filter:drop-shadow(1px 0 0 rgba(255,255,255,.92)) drop-shadow(-1px 0 0 rgba(255,255,255,.92)) drop-shadow(0 1px 0 rgba(255,255,255,.92)) drop-shadow(0 -1px 0 rgba(255,255,255,.92)) drop-shadow(0 0 7px rgba(255,255,255,.32))}
+.app-nav{display:flex;gap:2px;margin-left:auto;align-items:center;flex-wrap:wrap}
+.app-nav a{color:#c6d8ea;font-weight:550;font-size:15px;padding:10px 12px;border-radius:9px;min-height:44px;display:inline-flex;align-items:center}
+.app-nav a:hover{background:rgba(255,255,255,.08);color:#fff;text-decoration:none}
+.app-nav .btn{background:#fff;color:var(--navy);margin-left:12px;min-height:46px;padding:10px 22px}
+.app-nav .btn:hover{background:#dff2fc;color:var(--navy)}
+.mode-switch{margin-top:16px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:5px;display:grid;grid-template-columns:1fr 1fr;gap:5px;max-width:640px}
+.mode-switch a{border-radius:10px;padding:10px 8px;color:#b9cfe4;font-weight:600;font-size:15px;line-height:1.25;min-height:52px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.mode-switch a small{font-weight:500;font-size:11.5px;opacity:.75;margin-top:2px}
+.mode-switch a:hover{color:#fff;text-decoration:none;background:rgba(255,255,255,.06)}
+.mode-switch a.active{background:#fff;color:var(--navy)}
+.mode-switch a.active small{color:#4a6482;opacity:1}
+.app-burger{display:none;margin-left:auto;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);border-radius:10px;width:48px;height:48px;place-items:center}
+.app-mobile-menu{display:none;padding:6px 24px 18px}
+.app-mobile-menu a{display:flex;align-items:center;min-height:50px;font-weight:600;color:#e8f1f9;border-bottom:1px solid rgba(255,255,255,.14);font-size:16.5px}
+.app-mobile-menu .btn{width:100%;margin-top:14px;background:#fff;color:var(--navy)}
+.app-top.open .app-mobile-menu{display:block}
+.welcome-bar{background:var(--bg);border-bottom:1px solid var(--line)}
+.welcome-row{display:flex;align-items:center;gap:14px;padding-top:16px;padding-bottom:16px;position:relative}
+.welcome-row h2{font-size:clamp(21px,3vw,27px);font-weight:750}
+.welcome-row .sub{color:var(--muted);font-size:14px;margin-top:2px}
+.bell-wrap{margin-left:auto;position:relative}
+.bell-btn{position:relative;width:46px;height:46px;border-radius:12px;background:#fff;border:1px solid var(--line);display:grid;place-items:center;color:var(--muted)}
+.bell-btn:hover{color:var(--ink);border-color:var(--cyan)}
+.bell-btn .dot{position:absolute;top:10px;right:11px;width:8px;height:8px;border-radius:50%;background:var(--cyan-bright);border:2px solid #fff}
+.bell-panel{display:none;position:absolute;right:0;top:56px;width:min(330px,86vw);background:#fff;border:1px solid var(--line);border-radius:15px;box-shadow:0 24px 50px -20px rgba(10,30,56,.4);padding:16px;z-index:70}
+.bell-panel.open{display:block}
+.bell-panel h3{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--faint);margin-bottom:8px}
+.bell-panel a{display:block;padding:11px 4px;border-top:1px solid var(--line);color:var(--ink);font-size:14.5px}
+.bell-panel a b{color:var(--navy);display:block}
+.bell-panel a span{color:var(--muted);font-size:13px}
+.first-page{background:var(--bg);padding:24px 0 8px}
+.hero-card{position:relative;overflow:hidden;border-radius:20px;background:linear-gradient(120deg,#0a1e38 0%,#0e2c52 55%,#075a7d 115%);color:#eaf4fc;padding:38px 40px;box-shadow:0 1px 2px rgba(10,30,56,.05),0 18px 40px -22px rgba(10,30,56,.45)}
+.hero-card::after{content:"";position:absolute;inset:0;background:radial-gradient(560px 300px at 88% -10%,rgba(25,184,238,.35),transparent 65%),radial-gradient(420px 260px at 70% 115%,rgba(10,169,138,.25),transparent 65%);pointer-events:none}
+.hero-card>*{position:relative;z-index:1}
+.hero-pill{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:#8fdcff;background:rgba(25,184,238,.16);border:1px solid rgba(25,184,238,.45);padding:6px 13px;border-radius:99px}
+.hero-card h1{font-size:clamp(32px,5vw,52px);color:#fff;max-width:760px;margin-top:18px;font-weight:750}
+.hero-card h1 .accent{color:var(--cyan-bright)}
+.hero-card .lead{color:#bcd4ea;max-width:680px;margin-top:14px;font-size:17px}
+.hero-card .actions{display:flex;gap:11px;flex-wrap:wrap;margin-top:24px}
+.hero-card .btn{background:#fff;color:var(--navy)}
+.hero-card .btn:hover{background:#dff2fc}
+.hero-card .btn.ghost2{background:transparent;color:#fff;border-color:rgba(255,255,255,.4)}
+.hero-card .btn.ghost2:hover{border-color:#fff;background:transparent}
+.hero-stats{display:flex;gap:30px;flex-wrap:wrap;margin-top:28px;padding-top:20px;border-top:1px solid rgba(255,255,255,.16)}
+.hero-stats div b{font-family:"Archivo",sans-serif;font-size:19px;color:#fff;display:block}
+.hero-stats div span{font-size:12.5px;color:#9db8d2}
+.fp-head{display:flex;align-items:end;justify-content:space-between;gap:16px;margin:30px 0 14px;flex-wrap:wrap}
+.fp-head h2{font-size:21px}
+.fp-head p{color:var(--muted);font-size:14px;margin-top:4px;max-width:640px}
+.fp-card{background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:0 1px 2px rgba(10,30,56,.05),0 10px 30px -18px rgba(10,30,56,.25);padding:22px}
+.fp-journey{display:grid;grid-template-columns:repeat(6,1fr)}
+.fp-jstep{position:relative;padding:0 12px 0 0}
+.fp-jstep .node{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--bg2);color:var(--faint);font-weight:700;font-size:13px;border:2px solid var(--line);position:relative;z-index:1}
+.fp-jstep::before{content:"";position:absolute;top:17px;left:36px;right:2px;height:2px;background:var(--line)}
+.fp-jstep:last-child::before{display:none}
+.fp-jstep.now .node{background:var(--cyan);border-color:var(--cyan);color:#fff;box-shadow:0 0 0 5px rgba(0,152,216,.2)}
+.fp-jstep h3{font-size:13.5px;margin-top:11px}
+.fp-jstep p{font-size:12px;color:var(--muted);margin-top:3px;line-height:1.45}
+.fp-split{display:grid;grid-template-columns:1.55fr 1fr;gap:18px;margin-top:18px;align-items:stretch}
+.fp-chip{display:inline-flex;font-size:11.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--cyan);background:rgba(0,152,216,.1);border:1px solid rgba(0,152,216,.3);padding:4px 10px;border-radius:99px}
+.fp-chip.green{color:#12805c;background:rgba(18,128,92,.1);border-color:rgba(18,128,92,.32)}
+.ring-wrap{display:flex;gap:20px;align-items:center;margin-top:16px}
+.ring{position:relative;width:118px;height:118px;flex:none}
+.ring svg{transform:rotate(-90deg)}
+.ring-num{position:absolute;inset:0;display:grid;place-content:center;text-align:center}
+.ring-num b{font-family:"Archivo",sans-serif;font-size:27px;line-height:1;color:var(--navy)}
+.ring-num span{font-size:10.5px;color:var(--faint);font-weight:650;letter-spacing:.06em;text-transform:uppercase;margin-top:3px}
+.fp-card h3.t{font-size:17px;margin-top:13px}
+.fp-card .hint{color:var(--muted);font-size:13.5px;margin-top:5px}
+.btn-cyan{background:var(--cyan);color:#fff}
+.btn-cyan:hover{background:#0077ab}
+.qa-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.qa{display:flex;gap:12px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:14px;padding:15px;box-shadow:0 1px 2px rgba(10,30,56,.05),0 10px 30px -18px rgba(10,30,56,.25);color:var(--ink)}
+.qa:hover{border-color:var(--cyan);text-decoration:none}
+.qa .q-ic{width:38px;height:38px;border-radius:10px;background:rgba(0,152,216,.12);color:var(--cyan);display:grid;place-items:center;flex:none}
+.qa b{font-size:14px;display:block;line-height:1.3;color:var(--navy)}
+.qa span{font-size:12.5px;color:var(--muted);display:block;margin-top:3px;line-height:1.45}
+.first-page .strip{margin-top:30px;border-radius:16px;overflow:hidden}
+@media(max-width:920px){
+  .app-nav{display:none}
+  .app-burger{display:grid}
+  .app-logo img{height:62px}
+  .mode-switch{max-width:none}
+  .fp-split{grid-template-columns:1fr}
+  .fp-journey{grid-template-columns:repeat(3,1fr);gap:22px 0}
+  .fp-jstep:nth-child(3)::before{display:none}
+  .hero-card{padding:26px 22px}
+}
+@media(max-width:560px){
+  .qa-grid{grid-template-columns:1fr}
+  .fp-journey{grid-template-columns:1fr 1fr}
+  .fp-jstep:nth-child(3)::before{display:block}
+  .fp-jstep:nth-child(even)::before{display:none}
+  .hero-stats{display:grid;grid-template-columns:1fr 1fr;gap:16px 20px}
+  .hero-card .actions{flex-direction:column}
+  .hero-card .actions .btn{width:100%;text-align:center}
+  .ring-wrap{flex-direction:column;text-align:center}
+  .welcome-row .sub{display:none}
+}
 </style>
 <style>
 /* BASE redesign preview; corporate and trusted refinement of the editorial concept */
@@ -657,33 +768,31 @@ footer{background:#374151;padding:80px 0 0}
 <body id="top">
 <a class="skip-link" href="#main-content">Skip to main content</a>
 
-<div class="topbar"><div class="wrap">
-  <span><b>BASE Inc.</b>; Business Architecture for Smart Enterprises</span>
-  <span>Start with an <a href="#packages">Intelligence Readiness Assessment</a></span>
-</div></div>
-
-<header class="site" id="siteHeader">
-  <div class="wrap nav">
-    <a class="logo" href="#top" aria-label="BASE home">
-      <img class="logo-img" src="logo-icon.png" width="46" height="56" alt="BASE Inc. logo icon; Business Architecture for Smart Enterprises" decoding="async">
-      <span><span class="logo-word">BASE</span><span class="logo-sub" style="display:block">Business Architecture<br>for Smart Enterprises</span></span>
-    </a>
-    <nav class="nav-links" aria-label="Primary">
-      <a href="#platform" aria-label="BASE CORE organizational intelligence platform">Platform</a>
-      <a href="#solutions" aria-label="Solutions by industry">Solutions</a>
-      <a href="#services" aria-label="Data, knowledge and AI services">Services</a>
-      <a href="#packages">Packages</a>
-      <a href="#method">Method</a>
-      <a href="#company">Company</a>
-      <a href="blog/" aria-label="BASE Insights daily organizational intelligence briefing">Insights</a>
-      <a href="app/" aria-label="Open BASE App; client app and CORE dashboard">BASE App</a>
-    </nav>
-    <div class="nav-cta"><a class="btn btn-primary" href="#contact">Book a demo</a></div>
-    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">
-      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#374151" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-    </button>
+<header class="app-top" id="siteHeader">
+  <div class="wrap">
+    <div class="app-top-row">
+      <a class="app-logo" href="#top" aria-label="BASE; Business Architecture for Smart Enterprises; home"><img src="logo.png" width="471" height="538" alt="BASE; Business Architecture for Smart Enterprises"></a>
+      <nav class="app-nav" aria-label="Primary">
+        <a href="#platform">Platform</a>
+        <a href="#solutions">Solutions</a>
+        <a href="#services">Services</a>
+        <a href="#packages">Packages</a>
+        <a href="#method">Method</a>
+        <a href="#company">Company</a>
+        <a href="blog/">Insights</a>
+        <a href="app/">BASE App</a>
+        <a class="btn" href="#contact">Book a demo</a>
+      </nav>
+      <button class="app-burger" id="burger" aria-label="Open menu" aria-expanded="false">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+    <div class="mode-switch" role="group" aria-label="Choose app">
+      <a class="active" href="https://baseaisys.com/app/">Client App<small>Your engagement</small></a>
+      <a href="https://baseaisys.com/app/">CORE<small>Dashboard</small></a>
+    </div>
   </div>
-  <nav class="mobile-menu" aria-label="Mobile">
+  <nav class="app-mobile-menu" aria-label="Mobile">
     <a href="#platform">Platform</a>
     <a href="#solutions">Solutions by industry</a>
     <a href="#services">Services</a>
@@ -691,73 +800,113 @@ footer{background:#374151;padding:80px 0 0}
     <a href="#method">Method; BASE DATA 7</a>
     <a href="#company">Company</a>
     <a href="blog/">Insights; Daily Briefing</a>
-    <a class="btn btn-primary" href="#contact">Book a demo</a>
+    <a href="app/">BASE App</a>
+    <a class="btn" href="#contact">Book a demo</a>
   </nav>
 </header>
 
-<main id="main-content">
-
-<!-- HERO -->
-<div class="hero">
-  <div class="wrap">
-    <div class="hero-grid">
-      <div>
-        <p class="eyebrow">BASE Inc. · AI Advisory · BASE CORE · Organizational Intelligence</p>
-        <h1 class="editorial-h1" style="margin-top:18px">Trusted AI on <span class="accent">connected</span> organizational data</h1>
-        <p class="hero-sub">Staff shouldn’t spend hours searching files, inboxes, and systems; or re-entering the same information by hand. As your AI advisory and organizational intelligence partner, BASE Inc. connects fragmented organizational data, unifies it into governed knowledge, and makes it usable by your people, applications, and AI, with every answer traceable to its source.</p>
-        <div class="hero-ctas">
-          <a class="btn btn-primary" href="#readiness">Check your AI readiness; free, 2 minutes <span class="arr">→</span></a>
-          <a class="btn btn-ghost" href="#contact">Book a demo</a>
-        </div>
-        <p class="hero-note"><span class="dot"></span> For document-intensive organizations of 10–250 people first, designed to scale beyond them. No email required to see your readiness score. Prefer to talk? <a href="mailto:info@baseaisys.com">info@baseaisys.com</a> · <a href="#platform">Explore the BASE CORE platform</a></p>
-      </div>
-      <div class="diagram" role="img" aria-label="Diagram: paper, files, email, databases and media flow into BASE CORE, which serves governed search, AI copilots, APIs and dashboards.">
-        <div class="diagram-head">
-          <span class="t">How BASE CORE works</span>
-          <span class="chip">Governed estate</span>
-        </div>
-        <div class="flow">
-          <div class="flow-col">
-            <span class="flow-label">Every source</span>
-            <span class="node"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2h9l5 5v15H6z"/><path d="M14 2v6h6"/></svg>Paper &amp; scans</span>
-            <span class="node"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Email &amp; files</span>
-            <span class="node"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5"/><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg>ERP · CRM · DBs</span>
-            <span class="node"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="m3 16 5-5 4 4 3-3 6 6"/></svg>Images · audio · video</span>
-          </div>
-          <div class="flow-arrow" aria-hidden="true">→</div>
-          <div class="core-box">
-            <div class="cb-name">BASE <span>CORE</span></div>
-            <div class="cb-sub">The integrated organizational intelligence ecosystem</div>
-            <div class="core-tags"><span>CONNECT</span><span>UNIFY</span><span>GOVERN</span><span>ACTIVATE</span></div>
-          </div>
-          <div class="flow-arrow" aria-hidden="true">→</div>
-          <div class="flow-col">
-            <span class="flow-label">Every use</span>
-            <span class="node out"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>Governed search</span>
-            <span class="node out"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/><circle cx="12" cy="12" r="4"/></svg>AI copilots · RAG</span>
-            <span class="node out"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m8 6-6 6 6 6M16 6l6 6-6 6"/></svg>APIs &amp; automation</span>
-            <span class="node out"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></svg>Dashboards</span>
-          </div>
-        </div>
-        <div class="diagram-foot">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>
-          <span><b>Permissions enforced before retrieval.</b> People and AI only ever see what they are authorized to see; with provenance on every answer.</span>
-        </div>
-      </div>
+<div class="welcome-bar">
+  <div class="wrap welcome-row">
+    <div>
+      <h2>Welcome to BASE</h2>
+      <p class="sub">Your engagement, readiness, and next step in one place.</p>
     </div>
-  </div>
-  <div class="strip">
-    <div class="wrap">
-      <p class="strip-label">Format-agnostic by design; if your organization holds it, BASE can connect it</p>
-      <div class="strip-items">
-        <span>Paper records</span><span>Scanned documents</span><span>PDFs</span><span>Email</span>
-        <span>Spreadsheets</span><span>Shared drives</span><span>Databases</span><span>SaaS apps</span>
-        <span>Images</span><span>Audio</span><span>Video</span>
+    <div class="bell-wrap">
+      <button class="bell-btn" id="bellBtn" aria-label="Notifications" aria-expanded="false">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 1 0-12 0c0 7-3 8-3 8h18s-3-1-3-8"/><path d="M13.7 20a2 2 0 0 1-3.4 0"/></svg>
+        <span class="dot"></span>
+      </button>
+      <div class="bell-panel" id="bellPanel" role="region" aria-label="Notifications">
+        <h3>Notifications</h3>
+        <a href="#readiness"><b>Check your AI readiness</b><span>Five questions, about two minutes; get your score and starting point.</span></a>
+        <a href="#contact"><b>Book a demo</b><span>A 30-minute working session around your workflow.</span></a>
+        <a href="mailto:info@baseaisys.com"><b>info@baseaisys.com</b><span>5409 Yonge Street, Toronto, ON, M2N 5R6, Canada.</span></a>
       </div>
     </div>
   </div>
 </div>
 
+<main id="main-content">
+<div class="first-page">
+  <div class="wrap">
+    <div class="hero-card">
+      <span class="hero-pill">BASE CORE · Organizational Intelligence</span>
+      <h1>Your knowledge exists. Now it works <span class="accent">as one.</span></h1>
+      <p class="lead">BASE is your AI Advisory and enterprise AI consulting partner. We connect the information trapped in your files, systems, and records, unify it into governed knowledge, and make it usable by your people and AI; every answer traceable to its source.</p>
+      <div class="actions">
+        <a class="btn" href="#readiness">Check your AI readiness</a>
+        <a class="btn ghost2" href="#contact">Book a demo</a>
+        <a class="btn ghost2" href="https://baseaisys.com/app/">Open BASE App</a>
+      </div>
+      <div class="hero-stats">
+        <div><b>Connect</b><span>Every source, paper included</span></div>
+        <div><b>Unify</b><span>One meaning, everywhere</span></div>
+        <div><b>Govern</b><span>Permissions before retrieval</span></div>
+        <div><b>Activate</b><span>Search, copilots, automation</span></div>
+      </div>
+    </div>
+
+    <div class="fp-head">
+      <div><h2>Your journey with BASE</h2><p>From first conversation to managed service; you always know what happens next.</p></div>
+      <a class="btn btn-ghost" style="min-height:42px;padding:9px 18px" href="#method">See the full method</a>
+    </div>
+    <div class="fp-card"><div class="fp-journey">
+      <div class="fp-jstep now"><span class="node">1</span><h3>Discover</h3><p>Sources inventoried; pain measured.</p></div>
+      <div class="fp-jstep"><span class="node">2</span><h3>Assess</h3><p>Readiness, risk, and use cases scored.</p></div>
+      <div class="fp-jstep"><span class="node">3</span><h3>Pilot</h3><p>One workflow, measurable criteria.</p></div>
+      <div class="fp-jstep"><span class="node">4</span><h3>Build</h3><p>Connect, unify, and govern.</p></div>
+      <div class="fp-jstep"><span class="node">5</span><h3>Activate</h3><p>Search, copilots, automation.</p></div>
+      <div class="fp-jstep"><span class="node">6</span><h3>Operate</h3><p>Monitor, measure, improve.</p></div>
+    </div></div>
+
+    <div class="fp-split">
+      <div class="fp-card">
+        <span class="fp-chip">AI readiness</span>
+        <div class="ring-wrap">
+          <div class="ring" aria-hidden="true">
+            <svg width="118" height="118" viewBox="0 0 118 118"><circle cx="59" cy="59" r="50" fill="none" stroke="#eef2f6" stroke-width="11"/><circle cx="59" cy="59" r="50" fill="none" stroke="#0098d8" stroke-width="11" stroke-linecap="round" stroke-dasharray="314" stroke-dashoffset="240"/></svg>
+            <div class="ring-num"><b>?</b><span>Readiness</span></div>
+          </div>
+          <div>
+            <h3 class="t" style="margin-top:0">Is your information ready for AI?</h3>
+            <p class="hint">Five honest questions, about two minutes. You get a readiness score and the BASE starting point that fits; AI strategy consulting, data strategy, and AI governance advisory included.</p>
+            <a class="btn btn-cyan" style="margin-top:14px;min-height:44px;padding:10px 20px" href="#readiness">Start the check</a>
+          </div>
+        </div>
+      </div>
+      <div class="fp-card">
+        <span class="fp-chip green">Next step</span>
+        <h3 class="t">Start with one workflow, not a platform pitch</h3>
+        <p class="hint">An assessment inventories your sources, baselines the pain, and scopes a pilot with measurable acceptance criteria agreed before work begins.</p>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:16px">
+          <a class="btn btn-navy" style="min-height:44px;padding:10px 20px" href="#packages">View packages</a>
+          <a class="btn btn-ghost" style="min-height:44px;padding:10px 20px" href="mailto:info@baseaisys.com?subject=BASE%20demo%20request">Book a demo</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="fp-head">
+      <div><h2>Quick actions</h2><p>The things clients open most.</p></div>
+    </div>
+    <div class="qa-grid">
+      <a class="qa" href="#readiness"><span class="q-ic"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5"/></svg></span><span><b>AI readiness check</b><span>Score your information foundation in two minutes.</span></span></a>
+      <a class="qa" href="#services"><span class="q-ic"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3l8 3v6c0 4.5-3.4 7.7-8 9-4.6-1.3-8-4.5-8-9V6z"/><path d="m9 12 2 2 4-4"/></svg></span><span><b>AI Advisory services</b><span>AI strategy, data strategy, and AI governance.</span></span></a>
+      <a class="qa" href="https://baseaisys.com/app/"><span class="q-ic"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></svg></span><span><b>CORE Dashboard</b><span>Open the BASE App and governed search.</span></span></a>
+      <a class="qa" href="#packages"><span class="q-ic"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg></span><span><b>Packages and pricing</b><span>Staged entry; indicative CAD pricing.</span></span></a>
+    </div>
+
+    <div class="strip">
+      <div class="wrap" style="padding-left:26px;padding-right:26px">
+        <p class="strip-label">Format-agnostic by design; if your organization holds it, BASE can connect it</p>
+        <div class="strip-items">
+          <span>Paper records</span><span>Scanned documents</span><span>PDFs</span><span>Email</span>
+          <span>Spreadsheets</span><span>Shared drives</span><span>Databases</span><span>SaaS apps</span>
+          <span>Images</span><span>Audio</span><span>Video</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
 
 
 <!-- GOVERNANCE / TRUST STRIP; real BASE principles only -->
@@ -785,7 +934,7 @@ footer{background:#374151;padding:80px 0 0}
       <article class="definition-card"><h3>Who BASE is for</h3><p>Document-intensive organizations; initially about 10–250 people; in accounting and professional services, legal services, construction and engineering, manufacturing and distribution, and nonprofits and education. Healthcare is a later-stage focus.</p></article>
       <article class="definition-card"><h3>The problem BASE solves</h3><p>Knowledge trapped in paper, PDFs, email, spreadsheets, shared drives, databases, images, audio, and video; duplicated and inconsistent records; slow search; manual re-entry; and AI that cannot be trusted because its information foundation is ungoverned.</p></article>
       <article class="definition-card"><h3>How BASE works</h3><p>Start with one measurable workflow. Assess readiness, connect and digitize sources, structure and govern the information, then activate governed search, retrieval-augmented generation (RAG), copilots, APIs, dashboards, and automation; delivered through the BASE DATA 7 method.</p></article>
-      <article class="definition-card"><h3>How to start</h3><p>Take the free 2-minute AI readiness self-check below, or book a demo. Paid entry starts with BASE DISCOVER, an Intelligence Readiness Assessment from $750 CAD (indicative). Email <a href="mailto:info@baseaisys.com">info@baseaisys.com</a>.</p></article>
+      <article class="definition-card"><h3>How to start</h3><p>Take the free 2-minute AI readiness self-check below, or book a demo. Entry starts with BASE DISCOVER, an Intelligence Readiness Assessment from $750 CAD (indicative). Email <a href="mailto:info@baseaisys.com">info@baseaisys.com</a>.</p></article>
     </div>
   </div>
 </section>
@@ -941,7 +1090,7 @@ footer{background:#374151;padding:80px 0 0}
       <div>
         <p class="eyebrow">Free two-minute AI readiness self-check · No email required</p>
         <h2 style="font-size:clamp(30px,4.4vw,46px);margin:14px 0">AI readiness check: is your information ready for AI?</h2>
-        <p style="color:var(--muted);font-size:18px">Answer five honest questions about how information lives in your organization today. You'll get a readiness score and the BASE starting point that fits; the same logic our paid Intelligence Readiness Assessment applies in depth. Your score appears instantly; email is only needed if you choose to send us the brief.</p>
+        <p style="color:var(--muted);font-size:18px">Answer five honest questions about how information lives in your organization today. You'll get a readiness score and the BASE starting point that fits; the same logic our Intelligence Readiness Assessment applies in depth. Your score appears instantly; email is only needed if you choose to send us the brief.</p>
         <div class="contact-points" style="margin-top:30px">
           <div class="cp"><span class="icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></span><span><b>Outcome-led</b><span>We start from a workflow or measurable pain point; never technology for its own sake.</span></span></div>
           <div class="cp"><span class="icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l8 3v6c0 4.5-3.4 7.7-8 9-4.6-1.3-8-4.5-8-9V6z"/></svg></span><span><b>Governance-first</b><span>Permissions, provenance, retention, and auditability are in the design, not an afterthought.</span></span></div>
@@ -1248,7 +1397,7 @@ burger.addEventListener('click',function(){
   burger.setAttribute('aria-expanded',open?'true':'false');
   burger.setAttribute('aria-label',open?'Close menu':'Open menu');
 });
-header.querySelectorAll('.mobile-menu a').forEach(function(a){a.addEventListener('click',function(){header.classList.remove('open')})});
+header.querySelectorAll('.app-mobile-menu a').forEach(function(a){a.addEventListener('click',function(){header.classList.remove('open')})});
 
 /* ---- CORE layers ---- */
 var LAYERS=[
@@ -1565,5 +1714,6 @@ document.getElementById('downloadBrief').addEventListener('click',function(){
   form.onsubmit=function(e){e.preventDefault();var q=input.value.trim();if(!q)return;input.value='';ask(q);};
 })();
 </script>
+<script>(function(){var bell=document.getElementById('bellBtn'),panel=document.getElementById('bellPanel');if(bell&&panel){bell.addEventListener('click',function(e){e.stopPropagation();var o=panel.classList.toggle('open');bell.setAttribute('aria-expanded',o?'true':'false')});document.addEventListener('click',function(e){if(!panel.contains(e.target)){panel.classList.remove('open');bell.setAttribute('aria-expanded','false')}});}})();</script>
 </body>
 </html>
