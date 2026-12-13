@@ -581,7 +581,7 @@ svg.ic{flex:none}
           <div class="card">
             <span class="chip green">Next step</span>
             <h3 style="margin-top:13px">Start with one workflow, not a platform pitch</h3>
-            <p class="hint">A paid assessment inventories your sources, baselines the pain, and scopes a pilot with measurable acceptance criteria agreed before work begins.</p>
+            <p class="hint">An assessment inventories your sources, baselines the pain, and scopes a pilot with measurable acceptance criteria agreed before work begins.</p>
             <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:16px">
               <button class="btn small" data-goto="client:services">View packages</button>
               <a class="btn ghost small" href="mailto:info@baseaisys.com?subject=BASE%20demo%20request">Book a demo</a>
@@ -926,8 +926,8 @@ document.addEventListener('click',function(e){if(!notifPanel.contains(e.target))
 /* ---------- client: journey, quick actions ---------- */
 var JOURNEY=[
   {t:'Discovery',d:'Goals, workflows, systems, and costs mapped.',st:'done',label:'Complete'},
-  {t:'Paid assessment',d:'Sources, quality, access, and feasibility inventoried.',st:'now',label:'In progress'},
-  {t:'Paid pilot',d:'One narrow workflow, human validation, measured criteria.',st:'',label:'Next'},
+  {t:'Assessment',d:'Sources, quality, access, and feasibility inventoried.',st:'now',label:'In progress'},
+  {t:'Pilot',d:'One narrow workflow, human validation, measured criteria.',st:'',label:'Next'},
   {t:'Rollout',d:'Production architecture, governance, training, handover.',st:'',label:'Planned'},
   {t:'Managed service',d:'Pipelines, permissions, and quality monitored.',st:'',label:'Planned'},
   {t:'Expand',d:'New use cases on the same trusted foundation.',st:'',label:'Planned'}
@@ -1077,7 +1077,7 @@ function quizResult(){
   else{band='AI-ready foundation';rec='You are ready to scale governed AI across workflows. A <b>BASE CORE PILOT</b> followed by <b>BASE MANAGED</b> keeps quality, permissions, and performance improving in operation.';pkgIdx=4}
   quizCard.innerHTML='<div class="quiz-meta"><span>Your result</span><span>Readiness score</span></div>'+
     '<div class="quiz-score">'+pct+'<small> / 100</small></div><h3 class="q" style="margin-top:10px">'+band+'</h3>'+
-    '<p class="hint" style="font-size:14.5px">This is a directional self-check, not an audit; a paid assessment measures your actual sources, quality, and risk.</p>'+
+    '<p class="hint" style="font-size:14.5px">This is a directional self-check, not an audit; an assessment measures your actual sources, quality, and risk.</p>'+
     '<div class="rec-box"><b>Recommended starting point:</b><br>'+rec+'</div>'+
     '<div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:18px"><button type="button" class="btn cyan" id="quizCta">Book a demo around this</button><button type="button" class="btn ghost" id="quizRestart">Retake</button></div>';
   document.getElementById('quizRestart').addEventListener('click',function(){qStep=0;qAnswers=[];renderQuiz()});
