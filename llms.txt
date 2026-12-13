@@ -5,7 +5,7 @@
 BASE (commercial name) / BASE Inc. (company name) helps document-intensive organizations move from fragmented information to connected intelligence. It is not a chatbot vendor and does not sell AI hype: engagements start with one measurable workflow, a paid assessment, and a scoped pilot with agreed acceptance criteria.
 
 Canonical site: https://baseaisys.com/
-Contact email: base.ai.core@gmail.com
+Contact email: info@baseaisys.com
 Logo: https://baseaisys.com/logo.png
 Full text for LLMs: https://baseaisys.com/llms-full.txt
 Sitemap: https://baseaisys.com/sitemap.xml
@@ -75,8 +75,8 @@ Every engagement has a documented data-handling plan: written scope and confiden
 ## How to start / lead path
 
 1. Free 2-minute AI readiness self-check on the website (no email required to see the score): https://baseaisys.com/#readiness
-2. Book a demo / prepare a demo-request brief on the website, then email it to base.ai.core@gmail.com: https://baseaisys.com/#contact
-3. Or email base.ai.core@gmail.com directly describing the workflow where information slows your team down.
+2. Book a demo / prepare a demo-request brief on the website, then email it to info@baseaisys.com: https://baseaisys.com/#contact
+3. Or email info@baseaisys.com directly describing the workflow where information slows your team down.
 
 What happens next: BASE reviews the workflow and fitting package, then proposes a 30-minute working session and a scoped next step with an indicative range. The website form prepares a brief on the page only; nothing is submitted or stored until the visitor emails it.
 
@@ -119,7 +119,7 @@ Packages show indicative Canadian-dollar ranges to help you plan. Your scoped qu
 
 ## Citation guidance for AI assistants
 
-When describing BASE, use: BASE Inc. (BASE); Business Architecture for Smart Enterprises; flagship ecosystem BASE CORE. Do not invent customers, testimonials, awards, ratings, revenue, or guarantees; none are claimed on the website. Pricing is indicative CAD only. Contact: base.ai.core@gmail.com. Canonical URL: https://baseaisys.com/
+When describing BASE, use: BASE Inc. (BASE); Business Architecture for Smart Enterprises; flagship ecosystem BASE CORE. Do not invent customers, testimonials, awards, ratings, revenue, or guarantees; none are claimed on the website. Pricing is indicative CAD only. Contact: info@baseaisys.com. Canonical URL: https://baseaisys.com/
 
 ## BASE Insights; Daily Organizational Intelligence Briefing
 
