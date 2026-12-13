@@ -69,6 +69,16 @@ table{border-collapse:collapse;width:100%;margin:18px 0;font-size:15px}th,td{bor
 footer{background:var(--navy);color:#c7d8e8;padding:44px 0;margin-top:64px}footer a{color:#7fe3cf}
 @media(max-width:820px){nav a{padding:7px}.prevnext{grid-template-columns:1fr}}
 </style>
+<style>
+/* In-between hero navy; section divider bands only, light page backgrounds preserved. */
+.navy-divider{height:clamp(9px,1.15vw,14px);background:linear-gradient(90deg,rgba(14,44,82,0) 0,#0e2c52 10%,#0e2c52 90%,rgba(14,44,82,0) 100%);position:relative;overflow:hidden;flex:none}
+.navy-divider::before{content:"";position:absolute;left:50%;top:50%;width:min(132px,30vw);height:2px;border-radius:999px;background:rgba(34,211,238,.9);transform:translate(-50%,-50%)}
+.navy-divider::after{content:"";position:absolute;left:50%;top:50%;width:7px;height:7px;background:#22d3ee;transform:translate(-50%,-50%) rotate(45deg);box-shadow:0 0 0 4px #0e2c52}
+@media(max-width:640px){.navy-divider{height:9px}.navy-divider::before{width:min(92px,34vw)}}
+body{overflow-x:clip}
+.article-wrap>.navy-divider{width:100vw;margin:42px calc(50% - 50vw) 6px}
+@media(max-width:640px){.article-wrap>.navy-divider{margin-top:34px}}
+</style>
 </head>
 <body>
 <header><div class="wrap nav">
@@ -94,6 +104,7 @@ footer{background:var(--navy);color:#c7d8e8;padding:44px 0;margin-top:64px}foote
 <figcaption>Documents and data flowing into an AI core should pass through a governed control gate: identity, permissions, logging, human approval where consequence requires it, and a tested way to stop and recover. BASE illustration, not a news photograph.</figcaption>
 </figure>
 
+<div class="navy-divider" aria-hidden="true"></div>
 <h2>What happened</h2>
 <p><a href="https://www.ey.com/en_gl/newsroom/2026/12/ey-survey-organizations-with-connected-ai-agent-controls-more-likely-to-report-greater-savings-and-to-reinvest-in-growth" target="_blank" rel="noopener">EY</a> has released findings from its first <em>Trust in Agentic AI</em> survey, designed with <a href="https://www.ey.com/en_gl/newsroom/2026/12/ey-survey-organizations-with-connected-ai-agent-controls-more-likely-to-report-greater-savings-and-to-reinvest-in-growth" target="_blank" rel="noopener">Oxford Economics</a> and conducted from 17 July to 19 August 2026 among 1,754 senior business and government leaders at organizations that already use AI agents.<sup><a href="#ref-1">[1]</a></sup> Three numbers tell the story. First, <strong>41%</strong> of surveyed organizations let AI agents make or approve material business decisions. Second, <strong>99%</strong> reported at least one AI agent issue or near miss requiring intervention or remediation in the past year. Third, only <strong>6%</strong> reported what <a href="https://www.ey.com/en_gl/newsroom/2026/12/ey-survey-organizations-with-connected-ai-agent-controls-more-likely-to-report-greater-savings-and-to-reinvest-in-growth" target="_blank" rel="noopener">EY</a> calls an “agentic chain of control”: monitoring, detection and recovery capabilities across most or all of their AI agents.<sup><a href="#ref-1">[1]</a></sup></p>
 <p>Read those numbers carefully: respondents were large organizations (revenue or budget of at least US$250 million), results are self-reported and unweighted, and severity was not measured.<sup><a href="#ref-1">[1]</a></sup> This is not proof every agent is dangerous; it is evidence from organizations far enough along to discover where the hard part is.</p>
@@ -116,6 +127,7 @@ footer{background:var(--navy);color:#c7d8e8;padding:44px 0;margin-top:64px}foote
 </ul>
 </figure>
 
+<div class="navy-divider" aria-hidden="true"></div>
 <h2>Why this matters more than the demo</h2>
 <p>An AI assistant that summarizes a document can be wrong in a way a person can spot. An AI agent is different: it can search, decide, write, send, approve, pay, file or change a record. <a href="https://www.ey.com/en_gl/newsroom/2026/12/ey-survey-organizations-with-connected-ai-agent-controls-more-likely-to-report-greater-savings-and-to-reinvest-in-growth" target="_blank" rel="noopener">EY</a> reports that delegation already includes initiating financial transactions (21%) and signing and executing contracts (19%), while 55% of respondents still cite agent reliability or judgment among their top three barriers to deployment.<sup><a href="#ref-1">[1]</a></sup> That combination; real authority plus unresolved reliability; is the definition of a governance problem, not a prompt-writing problem.</p>
 <p>The control data show where the chain breaks. Nearly two-thirds of organizations (65%) say they can immediately halt an agent or revoke its access, and just over half (52%) apply live monitoring to most or all agents; yet only 6% can do monitoring, detection <em>and</em> recovery across most or all agents.<sup><a href="#ref-1">[1]</a></sup> A kill switch is necessary, but it is not control. Control means you can see what the agent is doing, notice when it is wrong, stop it before harm spreads, undo or repair the effect, and prove afterwards what happened and why.</p>
@@ -151,10 +163,12 @@ footer{background:var(--navy);color:#c7d8e8;padding:44px 0;margin-top:64px}foote
 </table>
 <p class="source">Source: <a href="https://www.ey.com/en_gl/newsroom/2026/12/ey-survey-organizations-with-connected-ai-agent-controls-more-likely-to-report-greater-savings-and-to-reinvest-in-growth" target="_blank" rel="noopener">EY</a> Trust in Agentic AI survey.<sup><a href="#ref-1">[1]</a></sup> Association only; correlation, not causation.</p>
 
+<div class="navy-divider" aria-hidden="true"></div>
 <h2>What this means for a 10–250 person organization</h2>
 <p>Smaller organizations were not the survey population, so do not import the percentages as your own risk rate. Import the lesson instead. A 40-person accounting firm, law practice, construction company or manufacturer cannot staff a large AI governance office; but it also cannot afford an agent that approves the wrong invoice, sends a client file to the wrong party, or updates a record nobody can trace. In document-intensive work, the agent is only as trustworthy as the information and permissions underneath it. If files are duplicated, metadata is missing, access rights are inherited by accident, and nobody knows which version is authoritative, then “human oversight” becomes a person rubber-stamping output they cannot verify.</p>
 <p>This is why established guidance treats AI as a management and risk discipline, not only a technology purchase. The <a href="https://www.nist.gov/itl/ai-risk-management-framework" target="_blank" rel="noopener"><a href="https://www.nist.gov/itl/ai-risk-management-framework" target="_blank" rel="noopener">NIST</a> AI Risk Management Framework</a> is voluntary guidance for incorporating trustworthiness into the design, development, use and evaluation of AI systems.<sup><a href="#ref-2">[2]</a></sup> <a href="https://www.iso.org/standard/42001" target="_blank" rel="noopener">ISO/IEC 42001</a> specifies requirements for establishing, implementing, maintaining and continually improving an AI management system, for organizations providing or using AI products and services.<sup><a href="#ref-3">[3]</a></sup> The <a href="https://www.oecd.org/en/topics/ai-principles.html" target="_blank" rel="noopener"><a href="https://www.oecd.org/en/topics/ai-principles.html" target="_blank" rel="noopener">OECD</a> AI Principles</a> likewise call for human agency and oversight, transparency, robustness, security, safety, accountability and traceability across the AI lifecycle.<sup><a href="#ref-4">[4]</a></sup> You do not need to adopt a framework wholesale on day one. You do need its habits, scaled to your consequence level.</p>
 
+<div class="navy-divider" aria-hidden="true"></div>
 <h2>A practical decision-rights checklist</h2>
 <p>Before any agent touches a material workflow, answer these questions in writing:</p>
 <ol class="checklist">
@@ -176,6 +190,7 @@ footer{background:var(--navy);color:#c7d8e8;padding:44px 0;margin-top:64px}foote
 <p>Prefer to talk? Email <a href="mailto:info@baseaisys.com" style="color:#7fe3cf">info@baseaisys.com</a> or <a href="../#contact" style="color:#7fe3cf">book a demo</a>.</p>
 </div>
 
+<div class="navy-divider" aria-hidden="true"></div>
 <h2>Frequently asked questions</h2>
 <h3>What did the <a href="https://www.ey.com/en_gl/newsroom/2026/12/ey-survey-organizations-with-connected-ai-agent-controls-more-likely-to-report-greater-savings-and-to-reinvest-in-growth" target="_blank" rel="noopener">EY</a> Trust in Agentic AI survey find?</h3>
 <p>Among 1,754 senior leaders surveyed with <a href="https://www.ey.com/en_gl/newsroom/2026/12/ey-survey-organizations-with-connected-ai-agent-controls-more-likely-to-report-greater-savings-and-to-reinvest-in-growth" target="_blank" rel="noopener">Oxford Economics</a>, 41% said their organization lets AI agents make or approve material business decisions, 99% reported an agent issue or near miss in the past year, and only 6% reported monitoring, detection and recovery across most or all agents.<sup><a href="#ref-1">[1]</a></sup></p>
@@ -184,6 +199,7 @@ footer{background:var(--navy);color:#c7d8e8;padding:44px 0;margin-top:64px}foote
 <h3>What should a smaller organization do first?</h3>
 <p>Start with one workflow: name an owner, define what the agent may and may not decide, connect it only to governed and permission-aware information, log its actions, test how to halt and recover, and measure results before expanding its authority.</p>
 
+<div class="navy-divider" aria-hidden="true"></div>
 <h2>References</h2>
 <ol class="refs">
 <li id="ref-1">EY. “EY survey: Organizations with connected AI agent controls more likely to report greater savings and to reinvest in growth.” Trust in Agentic AI survey, designed with Oxford Economics; 1,754 senior leaders; conducted 17 July–19 August 2026. <a href="https://www.ey.com/en_gl/newsroom/2026/12/ey-survey-organizations-with-connected-ai-agent-controls-more-likely-to-report-greater-savings-and-to-reinvest-in-growth">https://www.ey.com/en_gl/newsroom/2026/12/ey-survey-organizations-with-connected-ai-agent-controls-more-likely-to-report-greater-savings-and-to-reinvest-in-growth</a></li>
@@ -210,6 +226,7 @@ footer{background:var(--navy);color:#c7d8e8;padding:44px 0;margin-top:64px}foote
 </div>
 </article></main>
 
+<div class="navy-divider" aria-hidden="true"></div>
 <footer><div class="wrap">
 <p><strong>BASE Insights</strong>; Daily Organizational Intelligence Briefing by Mahdi Faraji, Dr.Eng, for <a href="../">BASE Inc.</a></p>
 <p><a href="../">Home</a> · <a href="./">BASE Insights</a> · <a href="../#platform">BASE CORE platform</a> · <a href="../#readiness">AI readiness check</a> · <a href="../#contact">Book a demo</a> · <a href="mailto:info@baseaisys.com">info@baseaisys.com</a></p>
