@@ -9,7 +9,7 @@
   <url>
     <loc>https://baseaisys.com/blog/</loc>
     <lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.9</priority>
-    <image:image><image:loc>https://baseaisys.com/blog/2026-12-14-agentic-ai-deployment-authority-gap.jpg</image:loc><image:title>Agentic AI deployment and authority; BASE Insights</image:title><image:caption>BASE illustration, not a news photograph.</image:caption></image:image>
+    <image:image><image:loc>https://baseaisys.com/blog/2026-12-13-cio-controls-agentic-ai-gap.jpg</image:loc><image:title>CIO controls and agentic AI; BASE Insights</image:title><image:caption>BASE illustration, not a news photograph.</image:caption></image:image>
   </url>
   <url>
     <loc>https://baseaisys.com/blog/2026-12-12-ai-agents-decision-rights-control.html</loc>
@@ -24,11 +24,11 @@
   <url>
     <loc>https://baseaisys.com/blog/2026-12-14-agentic-ai-deployment-authority-gap.html</loc>
     <lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
-    <image:image><image:loc>https://baseaisys.com/blog/2026-12-14-agentic-ai-deployment-authority-gap.jpg</image:loc><image:title>BASE illustration of a glowing AI core sending document and workflow cubes through a translucent control gate with a shield checkpoint, some cubes held back at the gate</image:title><image:caption>BASE illustration, not a news photograph.</image:caption></image:image>
+    <image:image><image:loc>https://baseaisys.com/blog/2026-12-14-agentic-ai-deployment-authority-gap.jpg</image:loc><image:title>Agentic AI deployment and authority gap; BASE Insights</image:title><image:caption>BASE illustration, not a news photograph.</image:caption></image:image>
   </url>
   <url>
     <loc>https://baseaisys.com/app/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -40,14 +40,110 @@
   </url>
   <url>
     <loc>https://baseaisys.com/llms.txt</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://baseaisys.com/llms-full.txt</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://baseaisys.com/zh/</loc>
+    <lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://baseaisys.com/zh/blog/</loc>
+    <lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://baseaisys.com/zh/blog/2026-12-12-ai-agents-decision-rights-control.html</loc>
+    <lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://baseaisys.com/zh/blog/2026-12-13-cio-controls-agentic-ai-gap.html</loc>
+    <lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://baseaisys.com/zh/blog/2026-12-14-agentic-ai-deployment-authority-gap.html</loc>
+    <lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://baseaisys.com/zh/app/</loc>
+    <lastmod>2026-12-14</lastmod><changefreq>weekly</changefreq><priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://baseaisys.com/fr/</loc>
+    <lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://baseaisys.com/fr/blog/</loc>
+    <lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://baseaisys.com/fr/blog/2026-12-12-ai-agents-decision-rights-control.html</loc>
+    <lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://baseaisys.com/fr/blog/2026-12-13-cio-controls-agentic-ai-gap.html</loc>
+    <lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://baseaisys.com/fr/blog/2026-12-14-agentic-ai-deployment-authority-gap.html</loc>
+    <lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://baseaisys.com/fr/app/</loc>
+    <lastmod>2026-12-14</lastmod><changefreq>weekly</changefreq><priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://baseaisys.com/es/</loc>
+    <lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://baseaisys.com/es/blog/</loc>
+    <lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://baseaisys.com/es/blog/2026-12-12-ai-agents-decision-rights-control.html</loc>
+    <lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://baseaisys.com/es/blog/2026-12-13-cio-controls-agentic-ai-gap.html</loc>
+    <lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://baseaisys.com/es/blog/2026-12-14-agentic-ai-deployment-authority-gap.html</loc>
+    <lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://baseaisys.com/es/app/</loc>
+    <lastmod>2026-12-14</lastmod><changefreq>weekly</changefreq><priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://baseaisys.com/ar/</loc>
+    <lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://baseaisys.com/ar/blog/</loc>
+    <lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://baseaisys.com/ar/blog/2026-12-12-ai-agents-decision-rights-control.html</loc>
+    <lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://baseaisys.com/ar/blog/2026-12-13-cio-controls-agentic-ai-gap.html</loc>
+    <lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://baseaisys.com/ar/blog/2026-12-14-agentic-ai-deployment-authority-gap.html</loc>
+    <lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://baseaisys.com/ar/app/</loc>
+    <lastmod>2026-12-14</lastmod><changefreq>weekly</changefreq><priority>0.7</priority>
   </url>
 </urlset>
