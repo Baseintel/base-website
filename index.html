@@ -477,6 +477,13 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .bell-panel a{display:block;padding:11px 4px;border-top:1px solid var(--line);color:var(--ink);font-size:14.5px}
 .bell-panel a b{color:var(--navy);display:block}
 .bell-panel a span{color:var(--muted);font-size:13px}
+.lang-wrap{position:relative;display:none}
+.lang-btn{position:relative;width:46px;height:46px;border-radius:12px;background:#fff;border:1px solid var(--line);display:grid;place-items:center;color:var(--muted)}
+.lang-btn:hover{color:var(--ink);border-color:var(--cyan)}
+.lang-panel{display:none;position:absolute;right:0;top:56px;width:min(220px,86vw);background:#fff;border:1px solid var(--line);border-radius:15px;box-shadow:0 24px 50px -20px rgba(10,30,56,.4);padding:10px 16px;z-index:70}
+.lang-panel.open{display:block}
+.lang-panel a{display:block;padding:11px 4px;border-top:1px solid var(--line);color:var(--navy);font-size:15px;font-weight:600}
+.lang-panel a:first-child{border-top:0}
 .first-page{background:var(--bg);padding:24px 0 8px}
 .hero-card{position:relative;overflow:hidden;border-radius:20px;background:linear-gradient(120deg,#0a1e38 0%,#0e2c52 55%,#075a7d 115%);color:#eaf4fc;padding:38px 40px;box-shadow:0 1px 2px rgba(10,30,56,.05),0 18px 40px -22px rgba(10,30,56,.45)}
 .hero-card::after{content:"";position:absolute;inset:0;background:radial-gradient(560px 300px at 88% -10%,rgba(25,184,238,.35),transparent 65%),radial-gradient(420px 260px at 70% 115%,rgba(10,169,138,.25),transparent 65%);pointer-events:none}
@@ -538,6 +545,8 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
   .app-tagline .cap{font-size:17px;font-weight:800;color:#fff}
   .first-page a[href^="mailto:info@baseaisys.com?subject=BASE%20demo"]{display:none}
   .app-burger{display:grid;margin-left:12px}
+  .bell-wrap{display:flex;gap:8px;align-items:center}
+  .lang-wrap{display:block}
   .app-logo img{height:62px}
   .fp-split{grid-template-columns:1fr}
   .fp-journey{grid-template-columns:repeat(3,1fr);gap:22px 0}
@@ -791,6 +800,8 @@ footer{background:#374151;padding:80px 0 0}
   .welcome-row h2{font-size:20px}
   .welcome-row .sub{display:none}
   .bell-btn{width:32px;height:32px;border-radius:9px}
+  .lang-btn{width:32px;height:32px;border-radius:9px}
+  .lang-panel{top:42px}
   .bell-panel{top:42px}
   .first-page{padding:8px 0 4px}
   .first-page>.wrap{display:grid;grid-template-columns:minmax(0,1.38fr) minmax(340px,.82fr);grid-template-areas:"hero hero" "jhead split" "jcard split" "qhead split" "qa split" "strip strip";gap:8px 14px}
@@ -904,6 +915,7 @@ footer{background:#374151;padding:80px 0 0}
       <p class="sub">Your engagement, readiness, and next step in one place.</p>
     </div>
     <div class="bell-wrap">
+      <div class="lang-wrap"><button class="lang-btn" id="langBtn" aria-label="Language" aria-expanded="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.9 5.7 3.9 9S14.5 18.4 12 21c-2.5-2.6-3.9-5.7-3.9-9S9.5 5.6 12 3z"/></svg></button><div class="lang-panel" id="langPanel" role="navigation" aria-label="Language"><a href="./">English</a><a href="zh/">中文</a><a href="fr/">Français</a><a href="es/">Español</a><a href="ar/">العربية</a></div></div>
       <button class="bell-btn" id="bellBtn" aria-label="Notifications" aria-expanded="false">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 1 0-12 0c0 7-3 8-3 8h18s-3-1-3-8"/><path d="M13.7 20a2 2 0 0 1-3.4 0"/></svg>
         <span class="dot"></span>
@@ -1955,6 +1967,6 @@ function isIdea(q){var s=' '+q.toLowerCase().replace(/-/g,' ')+' ';
   form.onsubmit=function(e){e.preventDefault();var q=input.value.trim();if(!q)return;input.value='';ask(q);};
 })();
 </script>
-<script>(function(){var bell=document.getElementById('bellBtn'),panel=document.getElementById('bellPanel');if(bell&&panel){bell.addEventListener('click',function(e){e.stopPropagation();var o=panel.classList.toggle('open');bell.setAttribute('aria-expanded',o?'true':'false')});document.addEventListener('click',function(e){if(!panel.contains(e.target)){panel.classList.remove('open');bell.setAttribute('aria-expanded','false')}});}})();</script>
+<script>(function(){var bell=document.getElementById('bellBtn'),panel=document.getElementById('bellPanel');if(bell&&panel){bell.addEventListener('click',function(e){e.stopPropagation();var o=panel.classList.toggle('open');bell.setAttribute('aria-expanded',o?'true':'false');if(o&&typeof lp!=='undefined'&&lp){lp.classList.remove('open');if(lb){lb.setAttribute('aria-expanded','false')}}});document.addEventListener('click',function(e){if(!panel.contains(e.target)){panel.classList.remove('open');bell.setAttribute('aria-expanded','false')}});var lb=document.getElementById('langBtn'),lp=document.getElementById('langPanel');if(lb&&lp){lb.addEventListener('click',function(e){e.stopPropagation();var o=lp.classList.toggle('open');lb.setAttribute('aria-expanded',o?'true':'false');if(o){panel.classList.remove('open');bell.setAttribute('aria-expanded','false')}});document.addEventListener('click',function(e){if(!lp.contains(e.target)){lp.classList.remove('open');lb.setAttribute('aria-expanded','false')}});}})();</script>
 </body>
 </html>
