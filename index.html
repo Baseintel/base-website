@@ -453,7 +453,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .app-nav .btn{background:#fff;color:var(--navy);margin-left:12px;min-height:46px;padding:10px 22px}
 .app-nav .btn:hover{background:#dff2fc;color:var(--navy)}
 .app-burger{display:none;margin-left:auto;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);border-radius:10px;width:48px;height:48px;place-items:center}
-.app-demo-mobile{display:none}
+.app-tagline{display:none}
 .app-mobile-menu{display:none;padding:6px 24px 18px}
 .app-mobile-menu a{display:flex;align-items:center;min-height:50px;font-weight:600;color:#e8f1f9;border-bottom:1px solid rgba(255,255,255,.14);font-size:16.5px}
 .app-mobile-menu .btn{width:100%;margin-top:14px;background:#fff;color:var(--navy)}
@@ -529,7 +529,10 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .first-page .strip{margin-top:30px;border-radius:16px;overflow:hidden}
 @media(max-width:920px){
   .app-nav{display:none}
-  .app-demo-mobile{display:inline-flex;background:#fff;color:var(--navy);min-height:44px!important;padding:10px 16px!important;margin-left:auto;flex:none}
+  .app-tagline{display:block;color:#dbe8f5;font-size:12px;line-height:1.35;font-weight:600;margin-left:auto;max-width:180px}
+  .app-tagline .cap{font-size:15px;font-weight:800;color:#fff}
+  .first-page a[href="#contact"]{display:none}
+  .first-page a[href^="mailto:info@baseaisys.com?subject=BASE%20demo"]{display:none}
   .app-burger{display:grid;margin-left:12px}
   .app-logo img{height:62px}
   .fp-split{grid-template-columns:1fr}
@@ -873,7 +876,7 @@ footer{background:#374151;padding:80px 0 0}
         <a href="app/">BASE App</a>
         <a class="btn" href="#contact">Book a demo</a>
       </nav>
-      <a class="btn app-demo-mobile" href="#contact">Book a demo</a>
+      <span class="app-tagline" aria-label="Business Architecture for Smart Enterprises"><span class="cap">B</span>usiness <span class="cap">A</span>rchitecture <span class="cap">f</span>or <span class="cap">S</span>mart <span class="cap">E</span>nterprises</span>
       <button class="app-burger" id="burger" aria-label="Open menu" aria-expanded="false">
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
       </button>
