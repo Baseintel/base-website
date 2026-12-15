@@ -38,6 +38,14 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://baseaisys.com/privacy.html</loc>
+    <lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://baseaisys.com/terms.html</loc>
+    <lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://baseaisys.com/feed.xml</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>daily</changefreq>
