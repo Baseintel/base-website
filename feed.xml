@@ -10,8 +10,19 @@
 <category>AI advisory</category>
 <ttl>1440</ttl>
 <atom:link href="https://baseaisys.com/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Mon, 14 Dec 2026 09:00:00 -0500</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 09:00:00 -0500</lastBuildDate>
 <image><url>https://baseaisys.com/logo.png</url><title>BASE Insights</title><link>https://baseaisys.com/blog/</link></image>
+<item>
+<title>No AI Lab Grades Above a C. Accountability Now Sits With the Buyer.</title>
+<link>https://baseaisys.com/blog/2026-12-15-ai-safety-index-no-lab-above-c.html</link>
+<guid isPermaLink="true">https://baseaisys.com/blog/2026-12-15-ai-safety-index-no-lab-above-c.html</guid>
+<pubDate>Tue, 15 Dec 2026 09:00:00 -0500</pubDate>
+<dc:creator>Mahdi Faraji, Dr.Eng</dc:creator>
+<author>info@baseaisys.com (Mahdi Faraji, Dr.Eng)</author>
+<category>AI governance</category><category>AI safety</category><category>Organizational intelligence</category>
+<description>The Future of Life Institute's Winter 2026 AI Safety Index grades all 11 leading AI companies at C or below; Anthropic leads at C, OpenAI fell hardest. Microsoft, the US Justice Department and the UK FCA all place accountability with the organization that deploys the agent. Evidence, graphs and a five-part evidence checklist for business leaders.</description>
+<enclosure url="https://baseaisys.com/blog/2026-12-15-ai-safety-index-no-lab-above-c.jpg" length="166686" type="image/jpeg"/>
+</item>
 <item>
 <title>Eight in Ten Enterprises Are Running AI Agents. Only One in Five Lets Them Act.</title>
 <link>https://baseaisys.com/blog/2026-12-14-agentic-ai-deployment-authority-gap.html</link>
