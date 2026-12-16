@@ -157,5 +157,5 @@ BASE Insights is the daily blog of BASE Inc., published every day at 9:00 AM Ame
 
 ## Privacy Policy and Terms of Use
 
-- Privacy Policy (effective 15 December 2026): what BASE Inc. collects through baseaisys.com, why it collects it, and how to contact BASE about it. The site uses Google Analytics 4 (Measurement ID G-H6PK22ZBPM) with cookies; visitors can block or delete cookies in browser settings. https://baseaisys.com/privacy.html
+- Privacy Policy (effective 15 December 2026): what BASE Inc. collects through baseaisys.com, why it collects it, and how to contact BASE about it. The site uses Google Analytics 4 with cookies; visitors can block or delete cookies in browser settings. https://baseaisys.com/privacy.html
 - Terms of Use (effective 15 December 2026): the terms that apply when using baseaisys.com. Terms are governed by the laws of Ontario and the federal laws of Canada applicable in Ontario. https://baseaisys.com/terms.html
