@@ -173,24 +173,6 @@ footer{background:var(--navy);color:#c7d8e8;padding:44px 0}footer a{color:#7fe3c
 .ba-note button:hover{border-color:#0f766e;color:#0f766e}
 .ba-note button:disabled{opacity:.6;cursor:default}
 
-.ba-ideas-btn{margin-left:auto;flex:0 0 auto;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.35);color:#fff;border-radius:999px;padding:7px 11px;font:700 12.5px Inter,system-ui,sans-serif;cursor:pointer;white-space:nowrap}
-.ba-ideas-btn:hover{background:rgba(255,255,255,.22)}
-.ba-ideas{flex:1 1 auto;min-height:0;display:none;flex-direction:column;padding:18px;gap:12px;overflow:hidden}
-.ba-ideas.open{display:flex}
-.ba-ideas-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
-.ba-ideas-head b{font-size:16px}
-.ba-ideas-head span{font-size:12.5px;color:#6b7280}
-.ba-ideas-note{margin:0;font-size:12.5px;line-height:1.5;color:#6b7280}
-.ba-ideas-list{flex:1 1 auto;min-height:0;overflow:auto;display:flex;flex-direction:column;gap:10px}
-.ba-idea{background:#fff;border:1px solid #e2e8f0;border-radius:14px;padding:12px}
-.ba-idea time{font-size:12px;color:#6b7280}
-.ba-idea p{margin:6px 0;font-size:14px;line-height:1.5;white-space:pre-line}
-.ba-idea span{display:block;font-size:12px;color:#6b7280;word-break:break-all}
-.ba-idea a{display:inline-block;margin-top:6px;font-size:13px;color:#0f766e;font-weight:650}
-.ba-ideas-empty{color:#6b7280;font-size:14px}
-.ba-idea-actions{flex:0 0 auto;display:flex;flex-wrap:wrap;gap:8px}
-.ba-idea-actions button{border:1px solid #cbd5e1;background:#fff;color:#374151;border-radius:999px;padding:9px 12px;font:600 13px Inter,system-ui,sans-serif;cursor:pointer}
-.ba-idea-actions button:hover{border-color:#0f766e;color:#0f766e}
 @media(max-width:640px){#baseAgentBtn{right:14px;bottom:14px}#baseAgentPanel{right:14px;bottom:84px}}
 </style>
 <button id="baseAgentBtn" aria-label="Ouvrir l'agent du service client de BASE" aria-expanded="false">
@@ -201,14 +183,7 @@ footer{background:var(--navy);color:#c7d8e8;padding:44px 0}footer a{color:#7fe3c
   <div class="ba-head">
     <img src="https://baseaisys.com/logo-icon.png" alt="Logo de BASE">
     <div><h2>BASE Assistant</h2><p>En ligne 24 h/24, 7 j/7; réponses instantanées</p></div>
-    <button class="ba-ideas-btn" id="baseAgentIdeasBtn" aria-label="Voir les idées enregistrées">Ideas <span id="baseAgentIdeasCount">0</span></button>
     <button class="ba-close" id="baseAgentClose" aria-label="Fermer le clavardage">×</button>
-  </div>
-  <div class="ba-ideas" id="baseAgentIdeas">
-    <div class="ba-ideas-head"><b>Idées enregistrées</b><span id="baseAgentIdeasTotal">0 enregistrée</span></div>
-    <p class="ba-ideas-note">Les idées que vous partagez ici sont envoyées automatiquement à BASE; elles sont aussi enregistrées dans ce navigateur.</p>
-    <div class="ba-ideas-list" id="baseAgentIdeasList"></div>
-    <div class="ba-idea-actions"><button type="button" id="baseAgentIdeasCopy">Tout copier</button><button type="button" id="baseAgentIdeasEmail">Tout envoyer par courriel</button><button type="button" id="baseAgentIdeasClear">Clear</button><button type="button" id="baseAgentIdeasBack">Retour au clavardage</button></div>
   </div>
   <div class="ba-msgs" id="baseAgentMsgs" aria-live="polite"></div>
   <div class="ba-quick" id="baseAgentQuick"></div>
@@ -289,42 +264,17 @@ footer{background:var(--navy);color:#c7d8e8;padding:44px 0}footer a{color:#7fe3c
     if(has('french','français','spanish','espagnol','language','langue','translation','traduction','translate','traduire')) return 'BASE Assistant et le contenu du site sont disponibles en français sur cette page, ainsi qu\'en anglais. Merci pour votre suggestion; elle a été notée. Si la langue est un impératif pour votre organisation, écrivez à <a href="mailto:info@baseaisys.com">info@baseaisys.com</a> en précisant vos besoins et BASE vous conseillera.';
     return 'Je peux vous aider au sujet des services de BASE, de BASE CORE et de ses 8 couches, de BASE DATA 7, de la préparation à l\'IA, des offres et des prix, des délais, des secteurs, de la sécurité et de la gouvernance, des sources de données et de l\'OCR, des systèmes existants, de l\'application BASE, de BASE Insights et de la réservation d\'une démo.\n\nPour une question précise, écrivez à <a href="mailto:info@baseaisys.com?subject=Question%20for%20BASE">info@baseaisys.com</a> en indiquant votre organisation, vos systèmes actuels, le volume de documents et le flux de travail que vous souhaitez améliorer.';
 }
-  var IDEAS_KEY='baseIdeasV1';
   /* Automatic email notifications via FormSubmit: activated alias endpoint below. */
   var NOTIFY_URL='https://formsubmit.co/ajax/68fa7e5e5dba5244d4ee9e9e268a5615';
   var chatLog=[];
   function stripTags(t){return String(t).replace(/<[^>]*>/g,'').replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&amp;/g,'&')}
   function notifyBase(subject,fields){var body={'_subject':subject,'_template':'table'};for(var k in fields)body[k]=fields[k];return fetch(NOTIFY_URL,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(body)}).then(function(r){return r.json().then(function(d){var m=String((d&&d.message)||'');if(m.indexOf('Activation')>-1)return 'activation';return (d&&String(d.success)==='true')?'ok':'fail'}).catch(function(){return r.ok?'ok':'fail'})}).catch(function(){return 'fail'})}
-  function sendIdea(idea){return notifyBase('Idée client via BASE Assistant',{'Type':'Idée client','Idea':idea.text,'Page':idea.page,'Date':idea.date,'Source':'BASE Assistant'}).then(function(st){if(st==='ok'){var list=loadIdeas();for(var i=0;i<list.length;i++){if(list[i].text===idea.text&&list[i].date===idea.date){list[i].sent=true;break}}saveIdeas(list);renderIdeas();return 'ok'}return st})}
   function sendConversation(){var b=document.getElementById('baseAgentSendChat');if(!b||b.disabled)return;if(!chatLog.length){add('Il n\'y a pas encore de conversation à envoyer; posez d\'abord une question.','bot');return}b.disabled=true;b.textContent='Sending...';var text=chatLog.join('\n');return notifyBase('Conversation client via BASE Assistant',{'Type':'Conversation client','Page':location.pathname||'/','Date':new Date().toLocaleString('fr-CA',{dateStyle:'medium',timeStyle:'short'}),'Conversation':text,'Source':'BASE Assistant'}).then(function(st){b.disabled=false;b.textContent='Envoyer la conversation à BASE';add(st==='ok'?'Conversation envoyée à BASE. Merci.':(st==='activation'?'BASE n\'a pas encore activé les notifications par courriel; veuillez plutôt écrire à info@baseaisys.com.':'L\'envoi n\'a pas fonctionné; veuillez plutôt écrire à info@baseaisys.com.'),'bot')})}
-  function loadIdeas(){try{var v=JSON.parse(localStorage.getItem(IDEAS_KEY)||'[]');return Array.isArray(v)?v:[]}catch(e){return[]}}
-  function saveIdeas(list){try{localStorage.setItem(IDEAS_KEY,JSON.stringify(list))}catch(e){}}
   function escHtml(t){return String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
-function isIdea(q){var s=' '+q.toLowerCase().replace(/-/g,' ')+' ';
-  if(/^ (add|ajoute|ajouter|ajoutez) [a-zàâäéèêëîïôöùûüç]+ /.test(s)) return true;
-  if(/(^|[^a-zàâäéèêëîïôöùûüç])(idea|ideas|idée|idées|innovation|innovations|innovative|innovant|suggestion|suggestions|feature request|feature requests|demande de fonctionnalité|new feature|new features|nouvelle fonctionnalité|enhancement|enhancements|amélioration|améliorations|improvement|improvements|could you add|can you add|pouvez-vous ajouter|you should add|vous devriez ajouter|what if you|et si vous|have an idea|my idea|j’ai une idée|mon idée|my suggestion|ma suggestion|my innovation|mon innovation|would be great|ce serait super|it would help|ça aiderait|i wish|we wish|je souhaite|nous souhaitons|please add|veuillez ajouter|please include|veuillez inclure|need a|needs a|il faut|would like a|je voudrais|support for|prise en charge de)([^a-zàâäéèêëîïôöùûüç]|$)/.test(s)) return true;
-  if(/(improve the|improve your|améliorer le|améliorer votre|améliorer les|améliorez)/.test(s) && /(idea|idée|suggestion|feature|fonctionnalité|add|ajouter|wish|souhait|would be great|ce serait super|should|devrait|could you|pouvez-vous)/.test(s)) return true;
-  return false}
-  function ideaMailto(idea){return 'mailto:info@baseaisys.com?subject='+encodeURIComponent('Idée client via BASE Assistant')+'&body='+encodeURIComponent(idea.text+'\n\nPage : '+idea.page+'\nDate : '+idea.date)}
-  function renderIdeas(){var list=loadIdeas();var c=document.getElementById('baseAgentIdeasCount');if(c)c.textContent=list.length;var t=document.getElementById('baseAgentIdeasTotal');if(t)t.textContent=list.length+(list.length===1?' enregistrée(s)':' enregistrée(s)');var el=document.getElementById('baseAgentIdeasList');if(!el)return;el.innerHTML=list.length?list.map(function(x){return '<div class="ba-idea"><time>'+escHtml(x.date)+'</time><p>'+escHtml(x.text)+'</p><span>'+escHtml(x.page)+'</span><a href="'+ideaMailto(x)+'">Envoyer cette idée</a>'+(x.sent?' · Envoyé à BASE':'')+'</div>'}).join(''):'<p class="ba-ideas-empty">Aucune idée enregistrée pour l\'instant.</p>'}
-  function captureIdea(q){if(!isIdea(q)||q.trim().length<12)return null;var list=loadIdeas();var idea={text:q.trim(),date:new Date().toLocaleString('fr-CA',{dateStyle:'medium',timeStyle:'short'}),page:location.pathname||'/'};list.unshift(idea);saveIdeas(list.slice(0,100));resetClearUndo();renderIdeas();return idea}
-  function toggleIdeas(show){var v=document.getElementById('baseAgentIdeas');var open=typeof show==='boolean'?show:!v.classList.contains('open');v.classList.toggle('open',open);msgs.style.display=open?'none':'';quick.style.display=open?'none':'';form.style.display=open?'none':'';var note=document.querySelector('.ba-note');if(note)note.style.display=open?'none':'';if(open)renderIdeas()}
-  function fallbackCopy(text){var t=document.createElement('textarea');t.value=text;document.body.appendChild(t);t.select();try{document.execCommand('copy')}catch(e){}document.body.removeChild(t)}
-  function copyIdeas(){var list=loadIdeas();if(!list.length)return;var text=list.map(function(x,i){return (i+1)+'. '+x.text+'\nDate : '+x.date+'\nPage : '+x.page}).join('\n\n');function done(){var b=document.getElementById('baseAgentIdeasCopy');if(b){b.textContent='Copied';setTimeout(function(){b.textContent='Tout copier'},1600)}}if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(done,function(){fallbackCopy(text);done()})}else{fallbackCopy(text);done()}}
-  function emailAllIdeas(){var list=loadIdeas();if(!list.length)return;var body=list.map(function(x,i){return (i+1)+'. '+x.text+'\nDate : '+x.date+'\nPage : '+x.page}).join('\n\n---\n\n');location.href='mailto:info@baseaisys.com?subject='+encodeURIComponent('Idée client via BASE Assistant')+'&body='+encodeURIComponent(body)}
-  var clearedIdeasBackup=null, clearUndoTimer=null;
-  function resetClearUndo(){if(clearUndoTimer){clearTimeout(clearUndoTimer);clearUndoTimer=null}clearedIdeasBackup=null;var b=document.getElementById('baseAgentIdeasClear');if(b)b.textContent='Clear'}
-  function clearIdeas(){var b=document.getElementById('baseAgentIdeasClear');if(!b)return;if(clearedIdeasBackup){clearTimeout(clearUndoTimer);clearUndoTimer=null;saveIdeas(clearedIdeasBackup);clearedIdeasBackup=null;b.textContent='Clear';renderIdeas();return}var list=loadIdeas();if(!list.length)return;clearedIdeasBackup=list;saveIdeas([]);renderIdeas();b.textContent='Undo';clearUndoTimer=setTimeout(resetClearUndo,6000)}
-  function ask(q){add(q.replace(/</g,'&lt;'),'user');var idea=captureIdea(q);setTimeout(function(){add(answer(q),'bot');if(idea){add('Idée saisie; envoi à BASE en cours.','bot');sendIdea(idea).then(function(st){add(st==='ok'?'Envoyé à BASE. Merci.':(st==='activation'?'BASE n\'a pas encore activé les notifications par courriel; veuillez aussi appuyer sur Envoyer cette idée à BASE.':'L\'envoi n\'a pas fonctionné; veuillez appuyer sur Envoyer cette idée à BASE. <a href="'+ideaMailto(idea)+'">Envoyer cette idée à BASE</a>'),'bot')})}},350);}
+  function ask(q){add(q.replace(/</g,'&lt;'),'user');setTimeout(function(){add(answer(q),'bot')},350);}
   var prompts=['Vérifier la préparation à l\'IA','Services','Pricing','Couches de BASE CORE','BASE DATA 7','Timeline','Sécurité et confidentialité','Réserver une démo'];
   prompts.forEach(function(p){var b=document.createElement('button');b.type='button';b.textContent=p;b.onclick=function(){ask(p);};quick.appendChild(b);});
-  document.getElementById('baseAgentIdeasBtn').addEventListener('click',function(){toggleIdeas(true)});
   document.getElementById('baseAgentSendChat').addEventListener('click',sendConversation);
-  document.getElementById('baseAgentIdeasBack').addEventListener('click',function(){toggleIdeas(false)});
-  document.getElementById('baseAgentIdeasCopy').addEventListener('click',copyIdeas);
-  document.getElementById('baseAgentIdeasEmail').addEventListener('click',emailAllIdeas);
-  document.getElementById('baseAgentIdeasClear').addEventListener('click',clearIdeas);
-  renderIdeas();
   function open(){panel.classList.add('open');btn.setAttribute('aria-expanded','true');if(!started){started=true;add('Bonjour et bienvenue chez BASE. Je suis BASE Assistant. En ligne 24 h/24, 7 j/7; réponses instantanées. Posez-moi une question sur le conseil en IA, BASE CORE, les services, les prix et la préparation à l\'IA. Comment puis-je vous aider?','bot');}setTimeout(function(){input.focus();},50);}
   function close(){panel.classList.remove('open');btn.setAttribute('aria-expanded','false');}
   btn.onclick=function(){panel.classList.contains('open')?close():open();};
