@@ -2,14 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://baseaisys.com/</loc>
-    <lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>1.0</priority>
+    <lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>1.0</priority>
     <image:image><image:loc>https://baseaisys.com/logo.png</image:loc><image:title>BASE logo; Business Architecture for Smart Enterprises</image:title><image:caption>Official BASE Inc. logo: geometric B mark above the word BASE and the tagline Business Architecture for Smart Enterprises.</image:caption></image:image>
     <image:image><image:loc>https://baseaisys.com/logo-icon.png</image:loc><image:title>BASE Inc. logo icon</image:title></image:image>
   </url>
   <url>
     <loc>https://baseaisys.com/blog/</loc>
-    <lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.9</priority>
-    <image:image><image:loc>https://baseaisys.com/blog/2026-12-15-ai-safety-index-no-lab-above-c.jpg</image:loc><image:title>AI safety index report card; BASE Insights</image:title><image:caption>BASE illustration, not a news photograph.</image:caption></image:image>
+    <lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.9</priority>
+    <image:image><image:loc>https://baseaisys.com/blog/2026-12-16-enterprise-signals-agentic-gap.jpg</image:loc><image:title>Enterprise Signals agentic gap; BASE Insights</image:title><image:caption>BASE illustration, not a news photograph.</image:caption></image:image>
   </url>
   <url>
     <loc>https://baseaisys.com/blog/2026-12-12-ai-agents-decision-rights-control.html</loc>
@@ -32,6 +32,11 @@
     <image:image><image:loc>https://baseaisys.com/blog/2026-12-15-ai-safety-index-no-lab-above-c.jpg</image:loc><image:title>BASE illustration of a glowing scorecard with graded rows, a magnifying glass examining AI cubes, a shield checkpoint and a control gate holding some cubes back</image:title><image:caption>BASE illustration, not a news photograph.</image:caption></image:image>
   </url>
   <url>
+    <loc>https://baseaisys.com/blog/2026-12-16-enterprise-signals-agentic-gap.html</loc>
+    <lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+    <image:image><image:loc>https://baseaisys.com/blog/2026-12-16-enterprise-signals-agentic-gap.jpg</image:loc><image:title>BASE illustration of glowing AI agent cubes flowing from document and data stacks along two diverging rising trend lines toward a bright horizon, the leading line climbing steeply ahead</image:title><image:caption>BASE illustration, not a news photograph.</image:caption></image:image>
+  </url>
+  <url>
     <loc>https://baseaisys.com/app/</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
@@ -47,19 +52,19 @@
   </url>
   <url>
     <loc>https://baseaisys.com/feed.xml</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://baseaisys.com/llms.txt</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://baseaisys.com/llms-full.txt</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.4</priority>
   </url>
