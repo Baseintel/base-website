@@ -2,14 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://baseaisys.com/</loc>
-    <lastmod>2026-12-18</lastmod><changefreq>daily</changefreq><priority>1.0</priority>
+    <lastmod>2026-12-19</lastmod><changefreq>daily</changefreq><priority>1.0</priority>
     <image:image><image:loc>https://baseaisys.com/logo.png</image:loc><image:title>BASE logo; Business Architecture for Smart Enterprises</image:title><image:caption>Official BASE Inc. logo: geometric B mark above the word BASE and the tagline Business Architecture for Smart Enterprises.</image:caption></image:image>
     <image:image><image:loc>https://baseaisys.com/logo-icon.png</image:loc><image:title>BASE Inc. logo icon</image:title></image:image>
   </url>
   <url>
     <loc>https://baseaisys.com/blog/</loc>
-    <lastmod>2026-12-18</lastmod><changefreq>daily</changefreq><priority>0.9</priority>
-    <image:image><image:loc>https://baseaisys.com/blog/2026-12-18-nist-risk-framework-agentic-ai.jpg</image:loc><image:title>NIST risk framework for agentic AI; BASE Insights</image:title><image:caption>BASE illustration, not a news photograph.</image:caption></image:image>
+    <lastmod>2026-12-19</lastmod><changefreq>daily</changefreq><priority>0.9</priority>
+    <image:image><image:loc>https://baseaisys.com/blog/2026-12-19-ai-cost-governance-agents-production.jpg</image:loc><image:title>AI cost governance for agents; BASE Insights</image:title><image:caption>BASE illustration, not a news photograph.</image:caption></image:image>
   </url>
   <url>
     <loc>https://baseaisys.com/blog/2026-12-12-ai-agents-decision-rights-control.html</loc>
@@ -47,6 +47,11 @@
     <image:image><image:loc>https://baseaisys.com/blog/2026-12-18-nist-risk-framework-agentic-ai.jpg</image:loc><image:title>BASE illustration of a translucent four-pillar governance framework with glowing AI agent cubes passing through a checklist gate with a shield checkpoint, on a deep navy background</image:title><image:caption>BASE illustration, not a news photograph.</image:caption></image:image>
   </url>
   <url>
+    <loc>https://baseaisys.com/blog/2026-12-19-ai-cost-governance-agents-production.html</loc>
+    <lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+    <image:image><image:loc>https://baseaisys.com/blog/2026-12-19-ai-cost-governance-agents-production.jpg</image:loc><image:title>BASE illustration of glowing AI agent cubes passing through a translucent financial ledger gate with checkmarks and receipts, above a rising trend line, on a deep navy background</image:title><image:caption>BASE illustration, not a news photograph.</image:caption></image:image>
+  </url>
+  <url>
     <loc>https://baseaisys.com/app/</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
@@ -62,19 +67,19 @@
   </url>
   <url>
     <loc>https://baseaisys.com/feed.xml</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://baseaisys.com/llms.txt</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://baseaisys.com/llms-full.txt</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.4</priority>
   </url>
