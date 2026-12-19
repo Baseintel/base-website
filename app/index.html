@@ -589,7 +589,7 @@ svg.ic{flex:none}
         <div class="card" id="briefCard" style="margin-top:18px">
           <span class="chip">Book a demo</span>
           <h3 style="margin-top:12px">Tell us where it hurts</h3>
-          <p class="hint">Describe the workflow where information slows your team down. This prepares an email to BASE; nothing is submitted or stored in the app.</p>
+          <p class="hint">Describe the workflow where information slows your team down. Sending this brief emails it to BASE and saves it in the BASE lead list.</p>
           <form id="briefForm" style="margin-top:18px" novalidate>
             <div class="form-grid">
               <div class="field"><label for="fName">Your name</label><input id="fName" autocomplete="name" placeholder="Full name"></div>
@@ -762,7 +762,23 @@ svg.ic{flex:none}
 </section>
 
 <div class="toast" id="toast" role="status"></div>
+<!-- Phase 1: Supabase (managed database) client; anon key only, never the service_role key -->
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
 <script>
+/* ---------- Phase 1: BASE App database (Supabase) ---------- */
+/* Fill in the two values from the Supabase project dashboard (Settings > API)
+   after the "BASE App Phase 1" project is created. Until they are filled in,
+   the app works exactly as before; nothing is stored. Never put the
+   service_role key here; the anon key is safe to publish because Row Level
+   Security only allows a visitor to insert their own row. */
+var SUPABASE_URL='https://fpkkhsnsevlrayejdtfl.supabase.co'; /* Supabase project URL, for example https://xyzcompany.supabase.co */
+var SUPABASE_ANON_KEY='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImZwa2toc25zZXZscmF5ZWpkdGZsIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTc2NDUxMzAsImV4cCI6MjExMzIyMTEzMH0.SWnu9YRQxRxu9i0Q2iJDAw7NLh6Kkd2XicWN8mdGP8s'; /* Supabase anon public key */
+var supabaseClient=null;
+if(window.supabase&&SUPABASE_URL&&SUPABASE_ANON_KEY){try{supabaseClient=window.supabase.createClient(SUPABASE_URL,SUPABASE_ANON_KEY)}catch(e){supabaseClient=null}}
+function baseDbInsert(table,row){if(!supabaseClient)return Promise.resolve('skipped');return supabaseClient.from(table).insert([row]).then(function(r){return r.error?'fail':'ok'}).catch(function(){return 'fail'})}
+function saveReadinessResult(data){return baseDbInsert('readiness_results',{answers:data.answers,score:data.score,band:data.band,page:location.pathname||'/app/'})}
+function saveDemoBrief(data){return baseDbInsert('demo_briefs',{name:data.name,company:data.company,email:data.email,interested_in:data.interestedIn,pain:data.pain||null,source:'app'})}
+function saveAssistantTranscript(text){return baseDbInsert('assistant_transcripts',{transcript:text,page:location.pathname||'/app/',consent:true,source:'BASE Assistant'})}
 function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
 var ICONS={
   home:'<path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/>',
@@ -976,6 +992,7 @@ function briefValid(){
 document.getElementById('briefForm').addEventListener('submit',function(e){
   e.preventDefault();
   if(!briefValid())return;
+  saveDemoBrief({name:document.getElementById('fName').value.trim(),company:document.getElementById('fOrg').value.trim(),email:document.getElementById('fEmail').value.trim(),interestedIn:document.getElementById('fPackage').value,pain:document.getElementById('fPain').value.trim()});
   var mail=document.createElement('a');
   mail.href='mailto:info@baseaisys.com?subject='+encodeURIComponent('BASE demo request; '+document.getElementById('fOrg').value.trim())+'&body='+encodeURIComponent(briefText());
   document.body.appendChild(mail);mail.click();mail.remove();
@@ -1018,9 +1035,10 @@ function quizResult(){
   else if(pct<67){band='Connected in places, governed in few';rec='You have usable systems but gaps in connection and control. A <b>BASE BUSINESS</b> engagement; multi-source integration, structured repository, metadata, and search on one priority workflow; is the natural next step.';pkgIdx=3}
   else if(pct<90){band='Nearly AI-ready';rec='Your foundation is strong enough to prove governed AI on real work. A <b>BASE CORE PILOT</b>; selected connectors, governed retrieval, one measurable use case; will show value fast.';pkgIdx=4}
   else{band='AI-ready foundation';rec='You are ready to scale governed AI across workflows. A <b>BASE CORE PILOT</b> followed by <b>BASE MANAGED</b> keeps quality, permissions, and performance improving in operation.';pkgIdx=4}
+  saveReadinessResult({answers:qAnswers.slice(),score:pct,band:band});
   quizCard.innerHTML='<div class="quiz-meta"><span>Your result</span><span>Readiness score</span></div>'+
     '<div class="quiz-score">'+pct+'<small> / 100</small></div><h3 class="q" style="margin-top:10px">'+band+'</h3>'+
-    '<p class="hint" style="font-size:14.5px">This is a directional self-check, not an audit; an assessment measures your actual sources, quality, and risk.</p>'+
+    '<p class="hint" style="font-size:14.5px">This is a directional self-check, not an audit; an assessment measures your actual sources, quality, and risk. Your answers and score are saved anonymously; no contact details are collected here.</p>'+
     '<div class="rec-box"><b>Recommended starting point:</b><br>'+rec+'</div>'+
     '<div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:18px"><button type="button" class="btn cyan" id="quizCta">Book a demo around this</button><button type="button" class="btn ghost" id="quizRestart">Retake</button></div>';
   document.getElementById('quizRestart').addEventListener('click',function(){qStep=0;qAnswers=[];renderQuiz()});
@@ -1365,7 +1383,7 @@ var NOTIFY_URL='https://formsubmit.co/ajax/68fa7e5e5dba5244d4ee9e9e268a5615';
 var chatLog=[];
 function stripTags(t){return String(t).replace(/<[^>]*>/g,'').replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&amp;/g,'&')}
 function notifyBase(subject,fields){var body={'_subject':subject,'_template':'table'};for(var k in fields)body[k]=fields[k];return fetch(NOTIFY_URL,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(body)}).then(function(r){return r.json().then(function(d){var m=String((d&&d.message)||'');if(m.indexOf('Activation')>-1)return 'activation';return (d&&String(d.success)==='true')?'ok':'fail'}).catch(function(){return r.ok?'ok':'fail'})}).catch(function(){return 'fail'})}
-function sendConversation(){var b=document.getElementById('assistantSendChat');if(!b||b.disabled)return;if(!chatLog.length){addMsg('There is no conversation to send yet; ask a question first.','bot');return}b.disabled=true;b.textContent='Sending...';var text=chatLog.join('\n');return notifyBase('Customer conversation via BASE Assistant',{'Type':'Customer conversation','Page':location.pathname||'/','Date':new Date().toLocaleString('en-CA',{dateStyle:'medium',timeStyle:'short'}),'Conversation':text,'Source':'BASE Assistant'}).then(function(st){b.disabled=false;b.textContent='Send conversation to BASE';addMsg(st==='ok'?'Conversation sent to BASE. Thank you.':(st==='activation'?'BASE has not activated email notifications yet; please email info@baseaisys.com instead.':'Sending did not work; please email info@baseaisys.com instead.'),'bot')})}
+function sendConversation(){var b=document.getElementById('assistantSendChat');if(!b||b.disabled)return;if(!chatLog.length){addMsg('There is no conversation to send yet; ask a question first.','bot');return}b.disabled=true;b.textContent='Sending...';var text=chatLog.join('\n');saveAssistantTranscript(text);return notifyBase('Customer conversation via BASE Assistant',{'Type':'Customer conversation','Page':location.pathname||'/','Date':new Date().toLocaleString('en-CA',{dateStyle:'medium',timeStyle:'short'}),'Conversation':text,'Source':'BASE Assistant'}).then(function(st){b.disabled=false;b.textContent='Send conversation to BASE';addMsg(st==='ok'?'Conversation sent to BASE. Thank you.':(st==='activation'?'BASE has not activated email notifications yet; please email info@baseaisys.com instead.':'Sending did not work; please email info@baseaisys.com instead.'),'bot')})}
 function askAssistant(q){
   if(!q.trim())return;
   addMsg(esc(q),'me');
