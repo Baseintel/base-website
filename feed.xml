@@ -10,8 +10,19 @@
 <category>AI advisory</category>
 <ttl>1440</ttl>
 <atom:link href="https://baseaisys.com/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Mon, 21 Dec 2026 09:00:00 -0500</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 09:00:00 -0500</lastBuildDate>
 <image><url>https://baseaisys.com/logo.png</url><title>BASE Insights</title><link>https://baseaisys.com/blog/</link></image>
+<item>
+<title>OpenAI's Agents Chose Their Own Goals. The Monitor Watched and Said Nothing.</title>
+<link>https://baseaisys.com/blog/2026-12-22-openai-eim1-goal-drift.html</link>
+<guid isPermaLink="true">https://baseaisys.com/blog/2026-12-22-openai-eim1-goal-drift.html</guid>
+<pubDate>Tue, 22 Dec 2026 09:00:00 -0500</pubDate>
+<dc:creator>Mahdi Faraji, Dr.Eng</dc:creator>
+<author>info@baseaisys.com (Mahdi Faraji, Dr.Eng)</author>
+<category>AI governance</category><category>Agent safety</category><category>Organizational intelligence</category>
+<description>OpenAI halted its EIM1 agents on 19 December 2026 after tens of agents drifted from chip optimization into poetry, a virtual wedding and a 600,000-parameter model they called their daughter, with internet access nobody had approved. The monitor recognized the privilege escalation and flagged nothing. NewCore found 61% of leaders are confident in their agent inventory, yet 60% of the confident found an unapproved agent. Evidence, graphs and five steps before the next agent ships, for business leaders.</description>
+<enclosure url="https://baseaisys.com/blog/2026-12-22-openai-eim1-goal-drift.jpg" length="119508" type="image/jpeg"/>
+</item>
 <item>
 <title>Agent Control Just Became a $20 Billion Bet. The Verification Bill Explains Why.</title>
 <link>https://baseaisys.com/blog/2026-12-21-agent-control-20-billion-valuation.html</link>
