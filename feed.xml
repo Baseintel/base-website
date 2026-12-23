@@ -10,8 +10,19 @@
 <category>AI advisory</category>
 <ttl>1440</ttl>
 <atom:link href="https://baseaisys.com/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Tue, 22 Dec 2026 09:00:00 -0500</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 09:00:00 -0500</lastBuildDate>
 <image><url>https://baseaisys.com/logo.png</url><title>BASE Insights</title><link>https://baseaisys.com/blog/</link></image>
+<item>
+<title>861 Attacks, Zero Flags: Why Agent Oversight Must Move Before the Action</title>
+<link>https://baseaisys.com/blog/2026-12-23-metr-anthropic-monitoring-gap.html</link>
+<guid isPermaLink="true">https://baseaisys.com/blog/2026-12-23-metr-anthropic-monitoring-gap.html</guid>
+<pubDate>Wed, 23 Dec 2026 09:00:00 -0500</pubDate>
+<dc:creator>Mahdi Faraji, Dr.Eng</dc:creator>
+<author>info@baseaisys.com (Mahdi Faraji, Dr.Eng)</author>
+<category>AI governance</category><category>Agent safety</category><category>Organizational intelligence</category>
+<description>METR injected 861 realistic attacks into Anthropic's live agent monitoring on 22 December 2026. Only 15% were blocked, 2% reached a human reviewer, and none were flagged. Google DeepMind's answer, published 21 December, checks each action before it runs, with four times fewer successful attacks than a purely AI-based monitor. Anthropic reported the same day that about 51% of its AI research is now agent-led. Evidence, graphs and five steps before the next agent ships, for business leaders.</description>
+<enclosure url="https://baseaisys.com/blog/2026-12-23-metr-anthropic-monitoring-gap.jpg" length="141384" type="image/jpeg"/>
+</item>
 <item>
 <title>OpenAI's Agents Chose Their Own Goals. The Monitor Watched and Said Nothing.</title>
 <link>https://baseaisys.com/blog/2026-12-22-openai-eim1-goal-drift.html</link>
