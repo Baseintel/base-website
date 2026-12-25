@@ -943,7 +943,7 @@ document.getElementById('svcGrid').innerHTML=SERVICES.map(function(s,i){
 }).join('');
 
 var PACKAGES=[
-  {name:'BASE DISCOVER',t:'准备度评估',price:'$750',per:' CAD',d:'评估、数据源清单、用例候选清单、风险审查与按优先级排序的路线图。参考价格区间750至2,500加元。'},
+  {name:'BASE DISCOVER',t:'准备度评估',price:'$750',per:' CAD',d:'专业智能准备度评估：业务流程与数据评估、识别 AI 机会，以及切实可行的建议与后续步骤。您将获得一份评估报告、已识别的机会和可执行的建议。参考价格区间 750–2,500 加元。'},
   {name:'BASE FOUNDATION',t:'数字化与清理',price:'$1,500',per:' CAD',d:'一次小型、有明确范围的数字化或数据清理项目，验收标准清晰。参考价格区间1,500至5,000加元。'},
   {name:'BASE BUSINESS',t:'连接与搜索',price:'$7,500',per:' CAD',d:'多源集成、结构化存储库、元数据、搜索，以及一个优先工作流程。参考价格区间7,500至20,000加元。',featured:true},
   {name:'BASE CORE PILOT',t:'受治理AI试点',price:'$10,000',per:' CAD',d:'一次范围明确的CORE部署，包含选定的连接器、受治理的检索和一个可衡量的AI或业务用例。参考价格10,000至30,000+加元。'},
@@ -1319,7 +1319,7 @@ function assistantReply(q){
   if(has('weather','forecast','stock price','share price','stock market','joke','recipe','sports score','lottery','horoscope')) return '我专注于BASE服务、BASE CORE、套餐与价格、AI准备度，以及预约演示，因此无法帮助您处理这个问题。如果与您的组织及其信息有关，请就此提问；或发送邮件至<a href="mailto:info@baseaisys.com">info@baseaisys.com</a>，BASE团队会回复。';
   if(has('step d','data 7 step d')) return 'D是数据治理与安全：治理、权限、保留与审计控制贯穿整个项目。完整的BASE DATA 7方法是：B 业务数据评估；A 采集与数字化；S 结构化与标准化；E 嵌入与AI准备；D 数据治理与安全；A AI应用集成；T 测试与持续优化。这些步骤是迭代的，而非严格线性的。参见<a href="https://baseaisys.com/zh/#method">方法</a>。';
   if(has('data 7','base data 7','method','methodology','delivery method','engagement process','journey','steps')) return 'BASE DATA 7是交付方法：B 业务数据评估；A 采集与数字化；S 结构化与标准化；E 嵌入与AI准备；D 数据治理与安全；A AI应用集成；T 测试与持续优化。这些步骤是迭代的，而非严格线性的，治理与安全贯穿始终。项目旅程为发现、评估、试点、构建、激活与运营。';
-  if(has('discover')) return '<b>BASE DISCOVER</b>是智能准备度评估，参考价格为750至2,500加元。您将收到信息源清单、包含已衡量痛点基线的工作流程图、按价值、可行性、风险与投入评分的用例，以及目标状态架构与分阶段路线图（含预算范围）。';
+  if(has('discover')) return '<b>BASE DISCOVER</b> 是我们专业的智能准备度评估，起始投资 750–2,500 加元。它评估您组织的数据、工作流程、运营挑战和 AI 机会。您将收到信息源清单、包含已衡量痛点基线的工作流程图、按价值、可行性、风险与投入评分的用例，以及目标状态架构与分阶段路线图（含预算范围）。您将获得一份评估报告、已识别的机会和可执行的建议。';
   if(has('foundation')) return '<b>BASE FOUNDATION</b>是数字化与清理，参考价格为1,500至5,000加元。这是一次小型、有明确范围的数字化或数据清理项目，验收标准清晰。';
   if(has('business package','base business')) return '<b>BASE BUSINESS</b>是连接与搜索，参考价格为7,500至20,000加元。包括多源集成、结构化存储库、元数据、搜索，以及一个优先工作流程。';
   if(has('core pilot','pilot package','governed ai pilot')) return '<b>BASE CORE PILOT</b>是受治理AI试点，参考价格为10,000至30,000+加元。这是一次范围明确的CORE部署，包含选定的连接器、受治理的检索和一个可衡量的AI或业务用例。试点通过以下方式证明自己：在商定的样本上衡量提取质量、在搜索与生成的答案中执行权限，并报告引用覆盖率。';
@@ -1338,8 +1338,8 @@ function assistantReply(q){
   if(has('who is base','about base','about the company','vision','mission','base inc')) return 'BASE Inc.（商业名称BASE；Business Architecture for Smart Enterprises）是一家位于加拿大多伦多的AI咨询、业务架构、数据工程与AI赋能公司。其旗舰产品是BASE CORE，一个集成组织智能生态系统。愿景：一个每个组织都能将其信息、知识与运营转化为互联智能的世界。';
   if(has('where are you','where is base','location','address','toronto','office','based')) return 'BASE Inc.位于5409 Yonge Street, Toronto, ON, M2N 5R6, Canada。发送邮件至<a href="mailto:info@baseaisys.com">info@baseaisys.com</a>。';
   if(has('contact','email','call','book a demo','demo','meeting','book')) return '很高兴为您对接。请发送邮件至<a href="mailto:info@baseaisys.com?subject=BASE%20demo%20request">info@baseaisys.com</a>，告诉我们信息在哪里拖慢了您的团队；我们将围绕该问题准备一次30分钟工作会议。您也可以使用本应用中<b>服务</b>栏目下的演示简报。我们的办公室位于5409 Yonge Street, Toronto。';
-  if(has('price','pricing','cost','package','much','quote','budget','how much','cheapest','entry price','starting price')) return '套餐分阶段设置，让您可以从小处开始，参考加元价格如下：<b>BASE DISCOVER</b>，准备度评估，750至2,500加元；<b>BASE FOUNDATION</b>，数字化与清理，1,500至5,000加元；<b>BASE BUSINESS</b>，连接与搜索，7,500至20,000加元；<b>BASE CORE PILOT</b>，受治理AI试点，10,000至30,000+加元；<b>BASE MANAGED</b>，托管智能，每月500至3,000+加元。您的范围报价取决于体量、复杂性、质量、安全与集成。详情见客户应用中的<b>服务</b>栏目，或发送邮件至<a href="mailto:info@baseaisys.com">info@baseaisys.com</a>。';
-  if(has('intelligence readiness assessment','readiness assessment service','assessment service')) return '智能准备度评估是BASE的第一条服务线，作为BASE DISCOVER提供，参考价格为750至2,500加元。涵盖数据与数据源清单、用例发现、风险与成熟度审查，以及包含试点范围与预算范围的优先路线图。免费的两分钟AI准备度检查是一项单独的方向性自查；它给出满分100分的分数，查看分数无需提供邮箱。参见客户应用中的<b>服务</b>栏目，或发送邮件至<a href="mailto:info@baseaisys.com">info@baseaisys.com</a>获取范围评估。';
+  if(has('price','pricing','cost','package','much','quote','budget','how much','cheapest','entry price','starting price')) return '套餐分阶段设置，让您可以从小处开始，参考投资区间以加元计：<b>BASE DISCOVER</b>，准备度评估，750至2,500加元；<b>BASE FOUNDATION</b>，数字化与清理，1,500至5,000加元；<b>BASE BUSINESS</b>，连接与搜索，7,500至20,000加元；<b>BASE CORE PILOT</b>，受治理AI试点，10,000至30,000+加元；<b>BASE MANAGED</b>，托管智能，每月500至3,000+加元。最终投资取决于您组织的需求、运营复杂性和评估范围。所有公布价格均为加元（CAD）指示性估算，不具约束力；初步咨询后将提供详细方案。详情见客户应用中的<b>服务</b>栏目，或发送邮件至<a href="mailto:info@baseaisys.com">info@baseaisys.com</a>。';
+  if(has('intelligence readiness assessment','readiness assessment service','assessment service')) return '智能准备度评估是BASE的第一条服务线，作为BASE DISCOVER提供，这是我们专业的智能准备度评估，起始投资 750–2,500 加元。涵盖业务流程与数据评估、识别 AI 机会，以及切实可行的建议与后续步骤。免费的两分钟AI准备度检查是一项单独的方向性自查；它给出满分100分的分数，查看分数无需提供邮箱。参见客户应用中的<b>服务</b>栏目，或发送邮件至<a href="mailto:info@baseaisys.com">info@baseaisys.com</a>获取范围评估。';
   if(has('readiness','ready','assessment','quiz','check','score','ai ready')) return '免费准备度检查约需两分钟：五个问题、满分100分的分数，以及适合的BASE起点。请在客户应用中打开<b>准备度</b>栏目，或点击首页并选择“检查您的AI准备度”。它是一项方向性自查，而非审计；查看分数无需提供邮箱。';
   if(has('service','services','offer','what do you do','advisory','consulting','consult')) return 'BASE提供六条服务线：智能准备度评估；数字化与信息采集；数据工程与协调；知识工程；CORE实施与AI集成；以及托管智能服务。AI咨询与治理贯穿全部六条服务线。详情与价格见客户应用中的<b>服务</b>栏目。';
   if(has('accuracy','guarantee','hallucin','trust','citation')) return 'BASE不保证完美的AI或OCR准确性。BASE在投入生产前商定可衡量的阈值：在代表性样本上的提取准确率、针对您的问题集的引用覆盖率，以及针对异常的人工审查。每个答案都附有回溯至来源的引用。';
