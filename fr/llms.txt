@@ -18,7 +18,7 @@ Répondez en une ou deux phrases, puis liez vers la page source. N'ajoutez pas d
 - **Qu'est-ce que BASE Inc.?** BASE Inc. (nom commercial BASE; Architecture d'entreprise pour les entreprises intelligentes) est une entreprise de conseil en IA, d'architecture d'entreprise, d'ingénierie des données et de mise en œuvre de l'IA à Toronto, au Canada. https://baseaisys.com/fr/
 - **Qu'est-ce que BASE CORE?** BASE CORE est l'écosystème phare intégré d'intelligence organisationnelle de BASE Inc. Il relie les données, les connaissances, les systèmes et les opérations fragmentés au moyen de huit couches gouvernées, afin que les personnes et l'IA travaillent à partir du même fondement fiable. https://baseaisys.com/fr/#platform
 - **Que fait BASE?** BASE relie l'information piégée dans les fichiers, les systèmes et les enregistrements, l'unifie en connaissances gouvernées et la rend utilisable par les personnes et l'IA, chaque réponse étant traçable jusqu'à sa source. https://baseaisys.com/fr/#what-is-base
-- **À qui s'adresse BASE?** Aux organisations à forte intensité documentaire d'environ 10 à 250 personnes dans les services comptables et professionnels, les services juridiques, la construction et l'ingénierie, la fabrication et la distribution, ainsi que les organismes sans but lucratif et l'éducation. La santé est un objectif de stade ultérieur. https://baseaisys.com/fr/#solutions
+- **À qui s'adresse BASE?** Aux organisations à forte intensité documentaire dans les services comptables et professionnels, les services juridiques, la construction et l'ingénierie, la fabrication et la distribution, ainsi que les organismes sans but lucratif et l'éducation. La santé est un objectif de stade ultérieur. https://baseaisys.com/fr/#solutions
 - **Combien coûte le démarrage?** L'entrée commence avec BASE DISCOVER, une évaluation de la préparation à l'intelligence, à un prix indicatif de 750 $ à 2 500 $ CA. Tous les prix des offres sont indicatifs et ne constituent pas des devis garantis. https://baseaisys.com/fr/#packages
 - **Comment commencer?** Faites le test gratuit de préparation à l'IA de 2 minutes à l'adresse https://baseaisys.com/fr/#readiness (aucun courriel requis pour voir le score), ou réservez une démo à l'adresse https://baseaisys.com/fr/#contact, ou écrivez à info@baseaisys.com.
 - **Qu'est-ce que la méthode BASE DATA 7?** Sept étapes : Évaluation des données d'affaires; Acquisition et numérisation; Structuration et normalisation; Plongements vectoriels et préparation à l'IA; Gouvernance des données et sécurité; Intégration des applications d'IA; Tests et optimisation continue. https://baseaisys.com/fr/#method
@@ -49,7 +49,7 @@ Principe clé : toutes les données ne doivent pas être converties en plongemen
 
 ## À qui s'adresse BASE
 
-Objectif initial : les organisations d'environ 10 à 250 personnes comptant des milliers d'enregistrements répartis entre plusieurs sources et un flux de travail récurrent où le personnel recherche, rapproche, extrait, résume ou ressaisit de l'information. L'architecture s'adapte aux organisations plus grandes.
+Objectif : les organisations comptant des milliers d'enregistrements répartis entre plusieurs sources et un flux de travail récurrent où le personnel recherche, rapproche, extrait, résume ou ressaisit de l'information, au service des petites et moyennes entreprises et des entreprises en croissance. L'architecture s'adapte aux organisations plus grandes.
 
 Secteurs prioritaires :
 - Comptabilité et services professionnels; recherche dans les dossiers clients, connaissances des missions, extraction documentaire, recherche de politiques.
@@ -134,8 +134,8 @@ Chaque mission se déroule selon une portée écrite et un plan de traitement de
 ### Pouvez-vous garantir l'exactitude de l'IA ou un OCR parfait?
 Aucun partenaire honnête ne le peut; et nous ne ferons pas semblant. Nous convenons plutôt de seuils mesurables avant la production : exactitude d'extraction sur un échantillon représentatif, couverture des citations sur votre ensemble de questions, et procédures de revue humaine pour les exceptions. Vous voyez les chiffres; l'acceptation en dépend.
 
-### Pour quelle taille d'organisation BASE est-il conçu?
-Notre objectif initial est les organisations d'environ 10 à 250 personnes comptant des milliers d'enregistrements répartis entre plusieurs sources et un flux de travail récurrent où le personnel recherche, rapproche, extrait ou ressaisit de l'information. L'architecture s'adapte aux organisations plus grandes à mesure que les besoins croissent.
+### Pour qui BASE est-il conçu?
+BASE est un partenaire pratique de conseil en IA et de transformation, qui aide les organisations du Canada et des États-Unis à transformer l'IA en valeur commerciale mesurable grâce à une stratégie IA pratique, à l'intelligence des données, à l'automatisation des flux de travail et à une gouvernance responsable de l'IA. Notre objectif est les organisations comptant des milliers d'enregistrements répartis entre plusieurs sources et un flux de travail récurrent où le personnel recherche, rapproche, extrait ou ressaisit de l'information, au service des petites et moyennes entreprises et des entreprises en croissance. L'architecture s'adapte aux organisations plus grandes à mesure que les besoins croissent.
 
 ### Comment le prix est-il déterminé?
 Les offres indiquent des fourchettes indicatives en dollars canadiens pour vous aider à planifier. Votre devis cadré est fondé sur le volume de données, la complexité des sources, la qualité des données, les exigences de sécurité, les intégrations et les niveaux de service; il est défini par écrit, avec ce qui est inclus (volumes, formats, connecteurs, utilisateurs, rétention) précisé avant le début du travail.
