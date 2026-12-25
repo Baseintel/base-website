@@ -17,7 +17,7 @@ Responde en una o dos frases y luego enlaza a la página fuente. No añadas afir
 - **¿Qué es BASE Inc.?** BASE Inc. (nombre comercial BASE; Business Architecture for Smart Enterprises) es una empresa de asesoría en IA, arquitectura empresarial, ingeniería de datos y habilitación de IA en Toronto, Canadá. https://baseaisys.com/es/
 - **¿Qué es BASE CORE?** BASE CORE es el ecosistema insignia integrado de inteligencia organizacional de BASE Inc. Conecta datos, conocimiento, sistemas y operaciones fragmentados a través de ocho capas gobernadas, para que las personas y la IA trabajen desde la misma base confiable. https://baseaisys.com/es/#platform
 - **¿Qué hace BASE?** BASE conecta la información atrapada en archivos, sistemas y registros, la unifica en conocimiento gobernado y la hace utilizable por las personas y la IA, con cada respuesta trazable hasta su fuente. https://baseaisys.com/es/#what-is-base
-- **¿Para quién es BASE?** Organizaciones intensivas en documentos de aproximadamente 10 a 250 personas en contabilidad y servicios profesionales, servicios legales, construcción e ingeniería, manufactura y distribución, y organizaciones sin fines de lucro y educación. La salud es un enfoque de etapa posterior. https://baseaisys.com/es/#solutions
+- **¿Para quién es BASE?** BASE, socio práctico de asesoría y transformación en IA, apoya a las pequeñas y medianas empresas y a las empresas en crecimiento en contabilidad y servicios profesionales, servicios legales, construcción e ingeniería, manufactura y distribución, y organizaciones sin fines de lucro y educación. La salud es un enfoque de etapa posterior. https://baseaisys.com/es/#solutions
 - **¿Cuánto cuesta empezar?** La entrada empieza con BASE DISCOVER, una evaluación de preparación para la inteligencia, con un indicativo de $750 a $2,500 CAD. Todos los precios de los paquetes son indicativos, no cotizaciones garantizadas. https://baseaisys.com/es/#packages
 - **¿Cómo empiezo?** Haz la evaluación gratuita de preparación para la IA de 2 minutos en https://baseaisys.com/es/#readiness (no se necesita correo para ver la puntuación), o reserva una demostración en https://baseaisys.com/es/#contact, o escribe a info@baseaisys.com.
 - **¿Qué es el método BASE DATA 7?** Siete pasos: Business Data Assessment; Acquisition and Digitization; Structuring and Standardization; Embedding and AI Preparation; Data Governance and Security; AI Application Integration; Testing and Continuous Optimization. https://baseaisys.com/es/#method
@@ -48,7 +48,7 @@ Principio clave: no todos los datos deben convertirse en embeddings. Los registr
 
 ## Para quién es BASE
 
-Enfoque inicial: organizaciones de aproximadamente 10–250 personas con miles de registros en múltiples fuentes y un flujo de trabajo recurrente donde el personal busca, concilia, extrae, resume o reingresa información. La arquitectura escala a organizaciones más grandes.
+Enfoque: organizaciones intensivas en documentos con miles de registros en múltiples fuentes y un flujo de trabajo recurrente donde el personal busca, concilia, extrae, resume o reingresa información, apoyando a las pequeñas y medianas empresas y a las empresas en crecimiento. La arquitectura escala a organizaciones más grandes.
 
 Verticales prioritarias:
 - Contabilidad y servicios profesionales; búsqueda de archivos de clientes, conocimiento de proyectos, extracción de documentos, recuperación de políticas.
@@ -134,7 +134,7 @@ Cada proyecto se ejecuta bajo un alcance escrito y un plan de manejo de datos: m
 Ningún socio honesto puede; y no vamos a fingir que sí. En cambio, acordamos umbrales medibles antes de la producción: precisión de extracción en una muestra representativa, cobertura de citas en tu conjunto de preguntas y procedimientos de revisión humana para las excepciones. Ves los números; la aceptación depende de ellos.
 
 ### ¿Para qué tamaño de organización está construido BASE?
-Nuestro enfoque inicial son organizaciones de aproximadamente 10–250 personas con miles de registros en múltiples fuentes y un flujo de trabajo recurrente donde el personal busca, concilia, extrae o reingresa información. La arquitectura escala a organizaciones más grandes a medida que crecen las necesidades.
+BASE es un socio práctico de asesoría y transformación en IA, que ayuda a las organizaciones de Canadá y Estados Unidos a convertir la IA en valor comercial medible mediante una estrategia práctica de IA, inteligencia de datos, automatización de flujos de trabajo y gobernanza responsable de la IA. Nuestro enfoque son organizaciones intensivas en documentos con miles de registros en múltiples fuentes y un flujo de trabajo recurrente donde el personal busca, concilia, extrae o reingresa información, apoyando a las pequeñas y medianas empresas y a las empresas en crecimiento. La arquitectura escala a organizaciones más grandes a medida que crecen las necesidades.
 
 ### ¿Cómo se determina el precio?
 Los paquetes muestran rangos indicativos en dólares canadienses para ayudarte a planificar. Tu cotización con alcance definido se basa en el volumen de datos, la complejidad de las fuentes, la calidad de los datos, los requisitos de seguridad, las integraciones y los niveles de servicio; definida por escrito, con lo que está incluido (volúmenes, formatos, conectores, usuarios, retención) detallado antes de comenzar el trabajo.
@@ -207,7 +207,7 @@ Organizaciones sin fines de lucro y educación: búsqueda de documentación de p
 
 Salud (etapa posterior): registros administrativos y formularios, recuperación de políticas, conocimiento operativo, flujos de trabajo aprobados con supervisión especializada. Los datos sensibles y la regulación requieren controles maduros, experiencia especializada y seguro antes de la aceptación.
 
-Perfil de cliente ideal: aproximadamente 10–250 empleados inicialmente; miles de registros o múltiples fuentes de información; un flujo de trabajo recurrente de búsqueda/conciliación/extracción/resumen/reingreso; un patrocinador ejecutivo y un dueño de proceso; presupuesto realista; disposición a proporcionar datos de muestra autorizados y participar en pruebas; necesidad de IA/automatización sin suficiente capacidad interna de ingeniería de datos o gestión del conocimiento.
+Perfil de cliente ideal: pequeñas y medianas empresas y empresas en crecimiento con miles de registros o múltiples fuentes de información; un flujo de trabajo recurrente de búsqueda/conciliación/extracción/resumen/reingreso; un patrocinador ejecutivo y un dueño de proceso; presupuesto realista; disposición a proporcionar datos de muestra autorizados y participar en pruebas; necesidad de IA/automatización sin suficiente capacidad interna de ingeniería de datos o gestión del conocimiento.
 
 ### Cómo se desarrollan los proyectos
 
