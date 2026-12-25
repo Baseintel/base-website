@@ -2,14 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://baseaisys.com/</loc>
-    <lastmod>2026-12-24</lastmod><changefreq>daily</changefreq><priority>1.0</priority>
+    <lastmod>2026-12-25</lastmod><changefreq>daily</changefreq><priority>1.0</priority>
     <image:image><image:loc>https://baseaisys.com/logo.png</image:loc><image:title>BASE logo; Business Architecture for Smart Enterprises</image:title><image:caption>Official BASE Inc. logo: geometric B mark above the word BASE and the tagline Business Architecture for Smart Enterprises.</image:caption></image:image>
     <image:image><image:loc>https://baseaisys.com/logo-icon.png</image:loc><image:title>BASE Inc. logo icon</image:title></image:image>
   </url>
   <url>
     <loc>https://baseaisys.com/blog/</loc>
-    <lastmod>2026-12-24</lastmod><changefreq>daily</changefreq><priority>0.9</priority>
-    <image:image><image:loc>https://baseaisys.com/blog/2026-12-24-wef-unit-of-governance-agentic-ai.jpg</image:loc><image:title>WEF unit of governance for agentic AI; BASE Insights</image:title><image:caption>BASE illustration, not a news photograph.</image:caption></image:image>
+    <lastmod>2026-12-25</lastmod><changefreq>daily</changefreq><priority>0.9</priority>
+    <image:image><image:loc>https://baseaisys.com/blog/2026-12-25-ai-governance-policy-enforcement-gap.jpg</image:loc><image:title>AI governance policy and enforcement gap; BASE Insights</image:title><image:caption>BASE illustration, not a news photograph.</image:caption></image:image>
   </url>
   <url>
     <loc>https://baseaisys.com/blog/2026-12-12-ai-agents-decision-rights-control.html</loc>
@@ -77,6 +77,11 @@
     <image:image><image:loc>https://baseaisys.com/blog/2026-12-24-wef-unit-of-governance-agentic-ai.jpg</image:loc><image:title>BASE illustration of small glowing AI agent cubes, each carrying a passport card, queuing to pass through a teal checkpoint gate with a green check and a named-owner badge, inside a glowing teal boundary, while one cube waits outside at a red stop barrier, on a deep navy background</image:title><image:caption>BASE illustration, not a news photograph.</image:caption></image:image>
   </url>
   <url>
+    <loc>https://baseaisys.com/blog/2026-12-25-ai-governance-policy-enforcement-gap.html</loc>
+    <lastmod>2026-12-25</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+    <image:image><image:loc>https://baseaisys.com/blog/2026-12-25-ai-governance-policy-enforcement-gap.jpg</image:loc><image:title>BASE illustration of a tall stack of policy documents with a glowing teal tear through the pages, beside a checkpoint gate with a green check where small glowing glass cubes pass through, one cube waiting at a red stop barrier, on a deep navy background</image:title><image:caption>BASE illustration, not a news photograph.</image:caption></image:image>
+  </url>
+  <url>
     <loc>https://baseaisys.com/app/</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
@@ -92,19 +97,19 @@
   </url>
   <url>
     <loc>https://baseaisys.com/feed.xml</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://baseaisys.com/llms.txt</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://baseaisys.com/llms-full.txt</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.4</priority>
   </url>
