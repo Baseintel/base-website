@@ -10,8 +10,19 @@
 <category>AI advisory</category>
 <ttl>1440</ttl>
 <atom:link href="https://baseaisys.com/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sat, 26 Dec 2026 09:00:00 -0500</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 09:00:00 -0500</lastBuildDate>
 <image><url>https://baseaisys.com/logo.png</url><title>BASE Insights</title><link>https://baseaisys.com/blog/</link></image>
+<item>
+<title>143 of 144 Attacks Got Through. Microsoft's Boundary Moves the Permission Outside the Model</title>
+<link>https://baseaisys.com/blog/2026-12-27-microsoft-boundary-agent-authority.html</link>
+<guid isPermaLink="true">https://baseaisys.com/blog/2026-12-27-microsoft-boundary-agent-authority.html</guid>
+<pubDate>Sun, 27 Dec 2026 09:00:00 -0500</pubDate>
+<dc:creator>Mahdi Faraji, Dr.Eng</dc:creator>
+<author>info@baseaisys.com (Mahdi Faraji, Dr.Eng)</author>
+<category>AI governance</category><category>Agent authority</category><category>Organizational intelligence</category>
+<description>A 37-author paper published on arXiv on 16 December 2026, reported on 27 December, proposes Boundary: every AI agent permission lives in a Reviewer-approved Connection outside the model, and every action is checked against it before it runs. In synthetic enterprises, Boundary completed 115 of 116 multi-step tasks while a conventional agent completed 73, and blocked all 144 injected banking attacks that succeeded without external checks. AWS made the same pattern a product at re:Invent 2026, and McKinsey finds 40% of large organizations scaling AI agents while EBIT impact from AI is flat at 37%. Evidence, graphs and five steps before your next agent goes live, for business leaders.</description>
+<enclosure url="https://baseaisys.com/blog/2026-12-27-microsoft-boundary-agent-authority.jpg" length="129170" type="image/jpeg"/>
+</item>
 <item>
 <title>Your Agent's Mistake Is Now Your Bill. Three Banks Just Wrote It Into the Contract</title>
 <link>https://baseaisys.com/blog/2026-12-26-banks-agent-liability-password-clause.html</link>
