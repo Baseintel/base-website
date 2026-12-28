@@ -10,8 +10,19 @@
 <category>AI advisory</category>
 <ttl>1440</ttl>
 <atom:link href="https://baseaisys.com/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sun, 27 Dec 2026 09:00:00 -0500</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 09:00:00 -0500</lastBuildDate>
 <image><url>https://baseaisys.com/logo.png</url><title>BASE Insights</title><link>https://baseaisys.com/blog/</link></image>
+<item>
+<title>China's First AI Law Reaches Its First Reading. The Rulebook Is Now a Statute</title>
+<link>https://baseaisys.com/blog/2026-12-28-china-ai-law-first-reading.html</link>
+<guid isPermaLink="true">https://baseaisys.com/blog/2026-12-28-china-ai-law-first-reading.html</guid>
+<pubDate>Mon, 28 Dec 2026 09:00:00 -0500</pubDate>
+<dc:creator>Mahdi Faraji, Dr.Eng</dc:creator>
+<author>info@baseaisys.com (Mahdi Faraji, Dr.Eng)</author>
+<category>AI governance</category><category>AI law</category><category>Organizational intelligence</category>
+<description>China's State Council submitted a draft Artificial Intelligence Law, 81 articles in six chapters, to the National People's Congress Standing Committee for a first reading on 28 December 2026. It proposes tiered and classified governance, special rules for key AI, and legal liability for safety failures; the full text has not been published. The EU AI Act shows how long the road is, and McKinsey finds 40% of large organizations scaling AI agents while EBIT impact from AI is flat at 37%. Evidence, graphs and five steps before the statute arrives, for business leaders.</description>
+<enclosure url="https://baseaisys.com/blog/2026-12-28-china-ai-law-first-reading.jpg" length="178577" type="image/jpeg"/>
+</item>
 <item>
 <title>143 of 144 Attacks Got Through. Microsoft's Boundary Moves the Permission Outside the Model</title>
 <link>https://baseaisys.com/blog/2026-12-27-microsoft-boundary-agent-authority.html</link>
