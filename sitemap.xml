@@ -2,14 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://baseaisys.com/</loc>
-    <lastmod>2026-12-28</lastmod><changefreq>daily</changefreq><priority>1.0</priority>
+    <lastmod>2026-12-29</lastmod><changefreq>daily</changefreq><priority>1.0</priority>
     <image:image><image:loc>https://baseaisys.com/logo.png</image:loc><image:title>BASE logo; Business Architecture for Smart Enterprises</image:title><image:caption>Official BASE Inc. logo: geometric B mark above the word BASE and the tagline Business Architecture for Smart Enterprises.</image:caption></image:image>
     <image:image><image:loc>https://baseaisys.com/logo-icon.png</image:loc><image:title>BASE Inc. logo icon</image:title></image:image>
   </url>
   <url>
     <loc>https://baseaisys.com/blog/</loc>
-    <lastmod>2026-12-28</lastmod><changefreq>daily</changefreq><priority>0.9</priority>
-    <image:image><image:loc>https://baseaisys.com/blog/2026-12-28-china-ai-law-first-reading.jpg</image:loc><image:title>China draft AI law first reading; BASE Insights</image:title><image:caption>BASE illustration, not a news photograph.</image:caption></image:image>
+    <lastmod>2026-12-29</lastmod><changefreq>daily</changefreq><priority>0.9</priority>
+    <image:image><image:loc>https://baseaisys.com/blog/2026-12-29-export-controls-modernization-act.jpg</image:loc><image:title>Export Controls Modernization Act; BASE Insights</image:title><image:caption>BASE illustration, not a news photograph.</image:caption></image:image>
   </url>
   <url>
     <loc>https://baseaisys.com/blog/2026-12-12-ai-agents-decision-rights-control.html</loc>
@@ -97,6 +97,11 @@
     <image:image><image:loc>https://baseaisys.com/blog/2026-12-28-china-ai-law-first-reading.jpg</image:loc><image:title>BASE illustration of an open statute book with a glowing scales-of-justice seal, a three-tier glass governance pyramid, tall columns, and small glass cubes representing AI agents passing a checkpoint gate with a green check while one cube waits at a red stop barrier, on a deep navy background</image:title><image:caption>BASE illustration, not a news photograph.</image:caption></image:image>
   </url>
   <url>
+    <loc>https://baseaisys.com/blog/2026-12-29-export-controls-modernization-act.html</loc>
+    <lastmod>2026-12-29</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+    <image:image><image:loc>https://baseaisys.com/blog/2026-12-29-export-controls-modernization-act.jpg</image:loc><image:title>BASE illustration of a large advanced semiconductor chip with glowing circuits passing through a glass checkpoint gate under a glowing location pin, a scales-of-justice motif and a tall column on the left, and small glass cubes representing AI agents queued at a red stop barrier on the right, on a deep navy background</image:title><image:caption>BASE illustration, not a news photograph.</image:caption></image:image>
+  </url>
+  <url>
     <loc>https://baseaisys.com/app/</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
@@ -112,19 +117,19 @@
   </url>
   <url>
     <loc>https://baseaisys.com/feed.xml</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://baseaisys.com/llms.txt</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://baseaisys.com/llms-full.txt</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.4</priority>
   </url>
