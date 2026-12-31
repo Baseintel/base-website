@@ -140,6 +140,15 @@ BASE is a practical AI advisory and transformation partner, helping organization
 ### How is pricing determined?
 Packages show indicative Canadian-dollar ranges to help you plan. Your scoped quote is based on data volume, source complexity, data quality, security requirements, integrations, and service levels; defined in writing, with what’s included (volumes, formats, connectors, users, retention) spelled out before work begins.
 
+### How much does an AI readiness assessment cost in Toronto?
+BASE DISCOVER is our professional Intelligence Readiness Assessment for organizations in Toronto and across Canada and the United States. Starting investment: CAD $750–$2,500. The final investment depends on your organization's requirements, operational complexity, and assessment scope. All published prices are indicative estimates in Canadian dollars (CAD), not binding quotations. A detailed proposal will be provided following an initial consultation. Before DISCOVER, you can take the free AI readiness check on our homepage; five questions, about two minutes, a readiness score out of 100, and no email required to see the score.
+
+### What does an AI readiness assessment cover for a small business?
+DISCOVER covers business workflow and data evaluation; identification of AI opportunities; practical recommendations and next steps. Clients leave DISCOVER with an assessment, identified opportunities, and actionable recommendations, not just a sales conversation. The assessment inventories data sources, reviews risk and maturity, and produces a prioritized roadmap with pilot scope and business case. A typical BASE engagement runs 8 to 12 weeks; bounded assessments and pilots can be shorter.
+
+### How do we start an AI readiness assessment with BASE in Toronto?
+Start with the free AI readiness check on the homepage; it takes about two minutes and gives a readiness score out of 100 with a recommended starting point. Then book a demo or contact BASE at info@baseaisys.com to scope DISCOVER for your organization. BASE Inc. is at 5409 Yonge Street, Toronto, ON, M2N 5R6, Canada, and supports small and medium-sized businesses and growing enterprises across Canada and the United States.
+
 ## BASE Insights articles (full summaries)
 
 ### 2026-12-31: The Year Agents Learned to Act. Governing the Agentic Enterprise at Scale
