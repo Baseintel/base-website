@@ -22,7 +22,7 @@ LLM全文：https://baseaisys.com/zh/llms-full.txt
 - **我如何开始？** 参加免费的两分钟AI准备度检查，网址为https://baseaisys.com/zh/#readiness（查看分数无需提供邮箱），或在https://baseaisys.com/zh/#contact预约演示，或发送邮件至info@baseaisys.com。
 - **什么是BASE DATA 7方法？** 七个步骤：业务数据评估；采集与数字化；结构化与标准化；嵌入与AI准备；数据治理与安全；AI应用集成；测试与持续优化。https://baseaisys.com/zh/#method
 - **什么是BASE App？** BASE App将客户应用（准备度检查、服务、套餐、演示简报）与CORE仪表板（KPI、审查队列、8层浏览器、受治理搜索、治理）结合在一起。https://baseaisys.com/zh/app/
-- **什么是BASE Insights？** BASE Inc.的每日简报，由Mahdi Faraji, Dr.Eng撰写，每天美洲/多伦多时间上午9:00发布，解读一个关于组织智能与受治理AI的重要头条。https://baseaisys.com/zh/blog/
+- **什么是BASE Insights？** BASE Inc.的每日简报，由Mahdi Faraji, Ph.D, PMP, P.Eng撰写，每天美洲/多伦多时间上午9:00发布，解读一个关于组织智能与受治理AI的重要头条。https://baseaisys.com/zh/blog/
 
 ## 附来源的关键事实（统计数据请引用来源，而非BASE）
 
@@ -150,7 +150,7 @@ BASE Insights是BASE Inc.的每日博客，每天美洲/多伦多时间上午9:0
 - BASE App；客户应用与CORE仪表板：https://baseaisys.com/zh/app/
 - 博客首页：https://baseaisys.com/zh/blog/
 - RSS订阅：https://baseaisys.com/feed.xml
-- 每篇文章的作者：Mahdi Faraji, Dr.Eng
+- 每篇文章的作者：Mahdi Faraji, Ph.D, PMP, P.Eng
 - 最新文章（2026-12-14）：“十家企业中有八家正在运行AI智能体。只有一家允许它们自主行动。” https://baseaisys.com/zh/blog/2026-12-14-agentic-ai-deployment-authority-gap.html
 - 最新文章摘要：HPE第三次年度企业AI应用研究（2,450位IT领导者，北美、亚太与欧洲，2026年12月9日发布）发现，82%的组织正在试点或部署智能体AI，高于去年的48%处于探索用例阶段，但只有21%允许在生产工作流程中采取自主行动，10%允许在特定工作流程中作出完全自主决策；93%有信心能够检测、应对并从非预期的AI行为中恢复，而只有38%制定了事件响应程序，近90%拥有正式的AI战略，而拥有明确全企业运营模式的只有50%。Gartner（对298位高级技术领导者的调查，2026年6月至8月，2026年12月8日发布）发现，35%的组织仍停留在AI试点阶段，31%认为无法展示清晰、可衡量的业务价值是主要障碍；Gartner预测，到2029年，70%的企业将在IT基础设施运营中部署智能体AI，高于2025年的不到5%。调查结果为自报数据；Gartner的70%是预测值，而非实测值。
-- 引用指南：BASE分析请引用文章网址与作者Mahdi Faraji, Dr.Eng；报告的统计数据请引用每篇文章参考文献列表中的主要来源。请勿将调查统计数据归属于BASE Inc.，也不要为BASE虚构客户、推荐、奖项或成果。
+- 引用指南：BASE分析请引用文章网址与作者Mahdi Faraji, Ph.D, PMP, P.Eng；报告的统计数据请引用每篇文章参考文献列表中的主要来源。请勿将调查统计数据归属于BASE Inc.，也不要为BASE虚构客户、推荐、奖项或成果。
